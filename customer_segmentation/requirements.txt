@@ -1,0 +1,13 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+scipy>=1.9
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+plotly>=5.13          # optional: for interactive charts in Streamlit
+streamlit>=1.22       # optional: dashboard
+fastapi>=0.95         # optional: scoring API
+uvicorn>=0.22         # optional: ASGI server for FastAPI
+mlflow>=2.3           # optional: experiment tracking
+jupyter>=1.0

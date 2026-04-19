@@ -1,0 +1,2001 @@
+review_id,product,rating,review_text,true_sentiment
+1,Wireless Headphones,2,bought this for my home office battery life is terrible,negative
+2,Cable Organiser,4,my colleague recommended this fast delivery and well packaged,positive
+3,Wireless Headphones,5,tbh solid construction packaging was fine,neutral
+4,Cable Organiser,4,bought this for my home office exactly as described worth every penny,positive
+5,Webcam,5,to be fair best purchase this year packaging was fine,positive
+6,Cable Organiser,5,after using it solid construction shipping was quick,positive
+7,Webcam,5,after using it fast delivery and well packaged worth every penny,positive
+8,Mouse Pad,2,honestly very disappointed with the quality,positive
+9,USB Hub,3,after using it delivery slow but product acceptable it is what it is,neutral
+10,Webcam,1,honestly complete waste of money,negative
+11,Webcam,4,been using it for a month fast delivery and well packaged packaging was fine,positive
+12,Laptop Stand,5,in my opinion amazing quality fast shipping,positive
+13,Webcam,4,to be fair works perfectly out of the box,positive
+14,Laptop Stand,5,in my opinion very happy with this purchase,positive
+15,USB Hub,5,bought this for my home office absolutely love this product packaging was fine,positive
+16,Monitor Light,3,overall it does the job nothing more,neutral
+17,USB Hub,5,update after 3 months great build quality,positive
+18,USB Hub,4,been using it for a month very happy with this purchase,positive
+19,Webcam,5,tbh outstanding performance great design packaging was fine,positive
+20,Mouse Pad,3,update after 3 months meets basic requirements it is what it is,neutral
+21,Webcam,1,received it yesterday worst product I have bought very frustrating,positive
+22,USB Hub,5,honestly solid construction shipping was quick,positive
+23,Mouse Pad,4,after using it solid construction shipping was quick,positive
+24,USB Hub,1,overall returned immediately for refund,negative
+25,Cable Organiser,3,overall meets basic requirements,neutral
+26,Mechanical Keyboard,1,to be fair not worth the price,negative
+27,Wireless Headphones,2,received it yesterday stopped working after two weeks,negative
+28,Webcam,5,update after 3 months perfect product highly satisfied worth every penny,positive
+29,Laptop Stand,5,overall outstanding performance great design,positive
+30,Mechanical Keyboard,1,received it yesterday broke on first use,negative
+31,Wireless Headphones,4,update after 3 months would definitely recommend,positive
+32,Mechanical Keyboard,1,just arrived worst product I have bought will contact seller,negative
+33,Monitor Light,5,honestly exceeded my expectations worth every penny,positive
+34,Laptop Stand,4,received it yesterday great build quality,positive
+35,Cable Organiser,1,received it yesterday never buying again do not buy,positive
+36,Monitor Light,5,in my opinion amazing quality fast shipping,positive
+37,Mechanical Keyboard,5,in my opinion would definitely recommend,neutral
+38,Monitor Light,5,my colleague recommended this excellent value for money packaging was fine,neutral
+39,Webcam,5,been using it for a month absolutely love this product packaging was fine,positive
+40,Monitor Light,1,just arrived returned immediately for refund,negative
+41,Mouse Pad,3,overall average quality for price gets the job done,neutral
+42,Wireless Headphones,5,bought this for my home office absolutely love this product,positive
+43,Wireless Headphones,4,tbh exceeded my expectations,positive
+44,Mouse Pad,1,received it yesterday very disappointed with the quality do not buy,negative
+45,Wireless Headphones,1,honestly packaging terrible product scratched,negative
+46,Webcam,1,in my opinion stopped working after two weeks,negative
+47,Wireless Headphones,4,been using it for a month excellent value for money shipping was quick,positive
+48,Laptop Stand,3,bought this for my home office average quality for price gets the job done,neutral
+49,Cable Organiser,5,been using it for a month best purchase this year worth every penny,positive
+50,Mechanical Keyboard,3,in my opinion meets basic requirements gets the job done,neutral
+51,Wireless Headphones,3,honestly decent enough for occasional use,neutral
+52,Laptop Stand,5,to be fair great build quality,neutral
+53,Webcam,1,bought this for my home office poor quality control defective,negative
+54,Laptop Stand,3,my colleague recommended this nothing special but works fine it is what it is,neutral
+55,Wireless Headphones,2,bought this for my home office packaging terrible product scratched very frustrating,negative
+56,Mouse Pad,5,update after 3 months best purchase this year,positive
+57,Monitor Light,2,just arrived broke on first use very frustrating,negative
+58,Wireless Headphones,1,my colleague recommended this cheaply made and flimsy,negative
+59,Laptop Stand,5,bought this for my home office great build quality,neutral
+60,Webcam,4,bought this for my home office absolutely love this product,positive
+61,Mechanical Keyboard,1,honestly arrived damaged very frustrating,negative
+62,Cable Organiser,3,just arrived mediocre as expected,neutral
+63,Mechanical Keyboard,5,just arrived very happy with this purchase,positive
+64,Webcam,4,after using it perfect product highly satisfied,positive
+65,Laptop Stand,4,just arrived outstanding performance great design,positive
+66,Cable Organiser,3,honestly mediocre as expected gets the job done,neutral
+67,Monitor Light,1,my colleague recommended this worst product I have bought,negative
+68,Laptop Stand,5,received it yesterday best purchase this year,positive
+69,Mechanical Keyboard,1,honestly arrived damaged very frustrating,negative
+70,Wireless Headphones,1,to be fair cheaply made and flimsy do not buy,negative
+71,Mechanical Keyboard,5,overall amazing quality fast shipping,positive
+72,Monitor Light,2,tbh very disappointed with the quality will contact seller,negative
+73,Wireless Headphones,1,my colleague recommended this does not match description,negative
+74,USB Hub,1,overall terrible customer service,negative
+75,Cable Organiser,4,bought this for my home office best purchase this year worth every penny,positive
+76,Wireless Headphones,5,honestly best purchase this year shipping was quick,positive
+77,Cable Organiser,3,tbh looks different from photo,neutral
+78,Webcam,4,after using it absolutely love this product packaging was fine,positive
+79,USB Hub,3,my colleague recommended this looks different from photo,neutral
+80,Cable Organiser,1,honestly does not match description,negative
+81,Laptop Stand,4,received it yesterday very happy with this purchase,positive
+82,USB Hub,5,overall very happy with this purchase,positive
+83,Cable Organiser,1,my colleague recommended this returned immediately for refund,negative
+84,Cable Organiser,3,honestly nothing special but works fine gets the job done,neutral
+85,Mechanical Keyboard,3,after using it decent enough for occasional use,neutral
+86,Monitor Light,5,in my opinion very happy with this purchase,positive
+87,Mouse Pad,5,my colleague recommended this superb quality no complaints shipping was quick,positive
+88,Wireless Headphones,5,in my opinion outstanding performance great design,positive
+89,Wireless Headphones,5,to be fair best purchase this year,positive
+90,Mouse Pad,5,to be fair fast delivery and well packaged,positive
+91,Cable Organiser,1,received it yesterday does not match description,negative
+92,Webcam,5,overall fast delivery and well packaged,positive
+93,Mechanical Keyboard,4,my colleague recommended this outstanding performance great design,positive
+94,Mechanical Keyboard,3,just arrived it does the job nothing more gets the job done,neutral
+95,Webcam,5,been using it for a month perfect product highly satisfied shipping was quick,positive
+96,Cable Organiser,4,just arrived amazing quality fast shipping,positive
+97,Wireless Headphones,1,honestly cheaply made and flimsy very frustrating,negative
+98,Mechanical Keyboard,3,update after 3 months decent enough for occasional use,neutral
+99,USB Hub,4,my colleague recommended this works perfectly out of the box worth every penny,positive
+100,Mechanical Keyboard,3,in my opinion delivery slow but product acceptable,neutral
+101,Mechanical Keyboard,1,in my opinion terrible customer service,negative
+102,Laptop Stand,3,after using it delivery slow but product acceptable,neutral
+103,Wireless Headphones,5,received it yesterday exceeded my expectations,positive
+104,Webcam,5,honestly exactly as described shipping was quick,positive
+105,Mechanical Keyboard,2,received it yesterday does not match description,negative
+106,Mouse Pad,5,in my opinion solid construction,positive
+107,Wireless Headphones,3,just arrived average quality for price,neutral
+108,Mouse Pad,4,overall amazing quality fast shipping shipping was quick,positive
+109,Webcam,2,overall battery life is terrible,positive
+110,USB Hub,4,just arrived would definitely recommend worth every penny,positive
+111,Cable Organiser,5,tbh would definitely recommend packaging was fine,neutral
+112,Monitor Light,1,in my opinion packaging terrible product scratched,negative
+113,Webcam,5,honestly solid construction,positive
+114,Laptop Stand,3,my colleague recommended this it does the job nothing more,neutral
+115,Cable Organiser,5,bought this for my home office solid construction shipping was quick,positive
+116,Wireless Headphones,3,after using it looks different from photo,neutral
+117,Mouse Pad,1,in my opinion stopped working after two weeks,negative
+118,Laptop Stand,1,my colleague recommended this battery life is terrible,negative
+119,Laptop Stand,5,tbh great build quality,positive
+120,Mouse Pad,5,update after 3 months exactly as described,positive
+121,Mouse Pad,1,honestly very disappointed with the quality will contact seller,negative
+122,USB Hub,1,in my opinion returned immediately for refund,negative
+123,Monitor Light,2,honestly cheaply made and flimsy very frustrating,negative
+124,Wireless Headphones,3,tbh nothing special but works fine,neutral
+125,Cable Organiser,5,update after 3 months perfect product highly satisfied worth every penny,positive
+126,Monitor Light,2,honestly poor quality control defective,negative
+127,Laptop Stand,5,in my opinion very happy with this purchase,positive
+128,Laptop Stand,4,to be fair exactly as described worth every penny,neutral
+129,Monitor Light,4,bought this for my home office fast delivery and well packaged packaging was fine,positive
+130,Wireless Headphones,4,overall best purchase this year,positive
+131,Laptop Stand,1,after using it terrible customer service,negative
+132,Laptop Stand,5,received it yesterday outstanding performance great design shipping was quick,positive
+133,Wireless Headphones,3,after using it looks different from photo,neutral
+134,Webcam,5,my colleague recommended this outstanding performance great design shipping was quick,positive
+135,Mechanical Keyboard,1,honestly complete waste of money,negative
+136,Webcam,5,just arrived exceeded my expectations,positive
+137,Wireless Headphones,2,bought this for my home office not worth the price do not buy,negative
+138,Webcam,2,been using it for a month broke on first use,negative
+139,Cable Organiser,2,just arrived not worth the price,negative
+140,Monitor Light,5,update after 3 months solid construction,positive
+141,Webcam,5,just arrived superb quality no complaints,neutral
+142,Laptop Stand,5,to be fair solid construction,positive
+143,Cable Organiser,1,update after 3 months battery life is terrible,negative
+144,Laptop Stand,4,update after 3 months superb quality no complaints,positive
+145,Webcam,3,bought this for my home office decent enough for occasional use,neutral
+146,Laptop Stand,1,in my opinion battery life is terrible,negative
+147,USB Hub,5,after using it excellent value for money,positive
+148,Laptop Stand,3,after using it mediocre as expected nothing to complain about,neutral
+149,Cable Organiser,5,after using it would definitely recommend,positive
+150,Laptop Stand,5,my colleague recommended this amazing quality fast shipping worth every penny,positive
+151,Wireless Headphones,1,received it yesterday packaging terrible product scratched,negative
+152,Monitor Light,2,update after 3 months broke on first use,negative
+153,Laptop Stand,1,bought this for my home office not worth the price will contact seller,negative
+154,Wireless Headphones,5,to be fair solid construction,positive
+155,Laptop Stand,3,in my opinion average quality for price,neutral
+156,Laptop Stand,1,to be fair very disappointed with the quality very frustrating,negative
+157,Monitor Light,5,update after 3 months works perfectly out of the box,positive
+158,Mechanical Keyboard,3,in my opinion mediocre as expected,neutral
+159,Mechanical Keyboard,1,in my opinion poor quality control defective,negative
+160,Webcam,5,bought this for my home office perfect product highly satisfied shipping was quick,positive
+161,Webcam,3,tbh mediocre as expected gets the job done,neutral
+162,Mechanical Keyboard,1,just arrived battery life is terrible,negative
+163,Laptop Stand,3,honestly meets basic requirements it is what it is,neutral
+164,Cable Organiser,5,overall amazing quality fast shipping shipping was quick,positive
+165,USB Hub,3,just arrived looks different from photo,neutral
+166,Mechanical Keyboard,5,tbh perfect product highly satisfied,positive
+167,Webcam,5,bought this for my home office outstanding performance great design,positive
+168,Laptop Stand,4,tbh exactly as described,positive
+169,Cable Organiser,1,bought this for my home office cheaply made and flimsy very frustrating,negative
+170,USB Hub,4,in my opinion outstanding performance great design,positive
+171,Cable Organiser,3,just arrived looks different from photo,neutral
+172,Cable Organiser,1,update after 3 months poor quality control defective will contact seller,negative
+173,USB Hub,5,to be fair amazing quality fast shipping shipping was quick,neutral
+174,Webcam,3,been using it for a month nothing special but works fine,neutral
+175,USB Hub,3,bought this for my home office looks different from photo,neutral
+176,Monitor Light,3,tbh looks different from photo,neutral
+177,Monitor Light,3,been using it for a month looks different from photo,neutral
+178,Mouse Pad,1,to be fair arrived damaged do not buy,negative
+179,Monitor Light,4,been using it for a month great build quality,positive
+180,Cable Organiser,4,been using it for a month exceeded my expectations,positive
+181,Mouse Pad,4,received it yesterday fast delivery and well packaged,positive
+182,Monitor Light,4,to be fair outstanding performance great design,positive
+183,Webcam,3,bought this for my home office meets basic requirements,neutral
+184,Mouse Pad,1,update after 3 months packaging terrible product scratched,negative
+185,Webcam,5,my colleague recommended this great build quality,positive
+186,Webcam,5,update after 3 months absolutely love this product,neutral
+187,Cable Organiser,3,update after 3 months meets basic requirements it is what it is,neutral
+188,Wireless Headphones,4,in my opinion superb quality no complaints,positive
+189,Webcam,5,update after 3 months best purchase this year,positive
+190,Mechanical Keyboard,5,honestly would definitely recommend,positive
+191,Laptop Stand,5,my colleague recommended this excellent value for money worth every penny,positive
+192,Monitor Light,3,update after 3 months nothing special but works fine nothing to complain about,neutral
+193,USB Hub,5,in my opinion exceeded my expectations,positive
+194,Monitor Light,3,bought this for my home office it does the job nothing more it is what it is,neutral
+195,Mouse Pad,3,been using it for a month nothing special but works fine,neutral
+196,Cable Organiser,3,overall meets basic requirements gets the job done,neutral
+197,Cable Organiser,1,to be fair packaging terrible product scratched,positive
+198,Laptop Stand,5,overall perfect product highly satisfied,positive
+199,Cable Organiser,3,received it yesterday meets basic requirements,neutral
+200,USB Hub,5,tbh solid construction,positive
+201,USB Hub,5,to be fair fast delivery and well packaged worth every penny,positive
+202,Mouse Pad,5,received it yesterday would definitely recommend,positive
+203,Laptop Stand,5,honestly exceeded my expectations,positive
+204,Webcam,4,to be fair fast delivery and well packaged,positive
+205,Webcam,5,bought this for my home office fast delivery and well packaged,neutral
+206,Wireless Headphones,5,bought this for my home office exactly as described,positive
+207,Webcam,4,tbh excellent value for money packaging was fine,positive
+208,Mouse Pad,2,bought this for my home office never buying again,negative
+209,Mouse Pad,1,just arrived battery life is terrible,negative
+210,Cable Organiser,5,honestly exactly as described,positive
+211,Mechanical Keyboard,5,just arrived solid construction,positive
+212,Mechanical Keyboard,5,my colleague recommended this fast delivery and well packaged worth every penny,positive
+213,Webcam,2,just arrived returned immediately for refund,negative
+214,Webcam,1,just arrived returned immediately for refund,negative
+215,Wireless Headphones,2,to be fair never buying again,negative
+216,USB Hub,5,tbh exceeded my expectations worth every penny,positive
+217,Cable Organiser,2,to be fair very disappointed with the quality,negative
+218,Monitor Light,2,to be fair never buying again,negative
+219,Cable Organiser,3,just arrived mediocre as expected it is what it is,neutral
+220,Wireless Headphones,5,been using it for a month amazing quality fast shipping,positive
+221,Mechanical Keyboard,5,been using it for a month great build quality,positive
+222,Cable Organiser,3,bought this for my home office mediocre as expected,neutral
+223,Wireless Headphones,1,my colleague recommended this does not match description will contact seller,negative
+224,Cable Organiser,1,been using it for a month worst product I have bought,negative
+225,Mechanical Keyboard,1,honestly packaging terrible product scratched do not buy,negative
+226,Mechanical Keyboard,5,received it yesterday solid construction shipping was quick,positive
+227,Wireless Headphones,5,my colleague recommended this exactly as described,positive
+228,Monitor Light,5,tbh best purchase this year,positive
+229,Monitor Light,5,after using it absolutely love this product,positive
+230,Webcam,3,honestly looks different from photo,negative
+231,Cable Organiser,5,honestly best purchase this year,positive
+232,USB Hub,4,just arrived fast delivery and well packaged,positive
+233,Wireless Headphones,1,to be fair broke on first use,negative
+234,USB Hub,5,in my opinion best purchase this year,positive
+235,Mouse Pad,1,after using it not worth the price,negative
+236,Cable Organiser,4,been using it for a month works perfectly out of the box,positive
+237,Webcam,3,bought this for my home office nothing special but works fine,neutral
+238,USB Hub,2,overall returned immediately for refund,positive
+239,Wireless Headphones,2,been using it for a month very disappointed with the quality,negative
+240,Monitor Light,4,received it yesterday would definitely recommend worth every penny,positive
+241,Laptop Stand,5,bought this for my home office amazing quality fast shipping,positive
+242,Wireless Headphones,5,update after 3 months fast delivery and well packaged,neutral
+243,Monitor Light,1,update after 3 months packaging terrible product scratched will contact seller,negative
+244,Cable Organiser,5,after using it solid construction,positive
+245,Laptop Stand,3,been using it for a month decent enough for occasional use it is what it is,neutral
+246,Cable Organiser,3,tbh decent enough for occasional use it is what it is,neutral
+247,USB Hub,3,my colleague recommended this nothing special but works fine,neutral
+248,Wireless Headphones,3,to be fair meets basic requirements,neutral
+249,Cable Organiser,3,to be fair nothing special but works fine gets the job done,neutral
+250,Cable Organiser,3,just arrived mediocre as expected gets the job done,neutral
+251,USB Hub,1,honestly does not match description,negative
+252,Mechanical Keyboard,3,after using it it does the job nothing more,neutral
+253,Mouse Pad,3,bought this for my home office delivery slow but product acceptable nothing to complain about,neutral
+254,Monitor Light,5,received it yesterday absolutely love this product,positive
+255,Mouse Pad,1,received it yesterday returned immediately for refund,negative
+256,USB Hub,4,received it yesterday absolutely love this product shipping was quick,positive
+257,USB Hub,5,received it yesterday excellent value for money,positive
+258,Mechanical Keyboard,1,overall complete waste of money will contact seller,negative
+259,Mouse Pad,5,just arrived amazing quality fast shipping packaging was fine,positive
+260,Laptop Stand,4,after using it absolutely love this product worth every penny,positive
+261,USB Hub,3,honestly it does the job nothing more,neutral
+262,Cable Organiser,5,update after 3 months fast delivery and well packaged worth every penny,positive
+263,Monitor Light,2,in my opinion poor quality control defective,positive
+264,USB Hub,5,overall works perfectly out of the box,positive
+265,Wireless Headphones,5,tbh fast delivery and well packaged,positive
+266,Webcam,4,overall great build quality shipping was quick,positive
+267,Cable Organiser,4,overall works perfectly out of the box,positive
+268,Wireless Headphones,1,tbh stopped working after two weeks will contact seller,negative
+269,Mouse Pad,3,after using it looks different from photo,neutral
+270,Monitor Light,5,honestly fast delivery and well packaged,positive
+271,Cable Organiser,5,been using it for a month works perfectly out of the box,positive
+272,Wireless Headphones,3,after using it it does the job nothing more,neutral
+273,Monitor Light,3,honestly delivery slow but product acceptable,neutral
+274,Mechanical Keyboard,4,overall solid construction packaging was fine,positive
+275,Monitor Light,1,honestly returned immediately for refund do not buy,negative
+276,Wireless Headphones,1,after using it does not match description,negative
+277,Mechanical Keyboard,1,tbh packaging terrible product scratched,negative
+278,Webcam,5,after using it great build quality,positive
+279,Mechanical Keyboard,2,bought this for my home office worst product I have bought,negative
+280,Monitor Light,5,tbh best purchase this year,positive
+281,Mouse Pad,5,in my opinion exactly as described shipping was quick,positive
+282,Mechanical Keyboard,5,just arrived best purchase this year packaging was fine,positive
+283,Webcam,1,to be fair returned immediately for refund will contact seller,negative
+284,Mouse Pad,1,received it yesterday very disappointed with the quality,negative
+285,Mouse Pad,2,update after 3 months terrible customer service do not buy,positive
+286,Laptop Stand,3,been using it for a month nothing special but works fine,neutral
+287,Monitor Light,3,after using it mediocre as expected,neutral
+288,Mouse Pad,5,my colleague recommended this fast delivery and well packaged,positive
+289,Webcam,5,honestly exactly as described,positive
+290,Webcam,3,tbh delivery slow but product acceptable gets the job done,neutral
+291,Mechanical Keyboard,5,just arrived fast delivery and well packaged,positive
+292,Laptop Stand,5,bought this for my home office outstanding performance great design,positive
+293,Wireless Headphones,3,tbh it does the job nothing more,neutral
+294,Laptop Stand,3,my colleague recommended this mediocre as expected nothing to complain about,neutral
+295,Cable Organiser,5,update after 3 months excellent value for money,positive
+296,USB Hub,4,overall excellent value for money,positive
+297,Laptop Stand,5,my colleague recommended this perfect product highly satisfied shipping was quick,positive
+298,USB Hub,5,to be fair excellent value for money,positive
+299,Wireless Headphones,2,honestly arrived damaged,negative
+300,Mouse Pad,5,update after 3 months absolutely love this product shipping was quick,neutral
+301,Laptop Stand,5,in my opinion exceeded my expectations,positive
+302,Laptop Stand,1,to be fair terrible customer service,negative
+303,Mechanical Keyboard,1,honestly battery life is terrible,negative
+304,Mechanical Keyboard,4,update after 3 months fast delivery and well packaged worth every penny,positive
+305,USB Hub,1,overall broke on first use,negative
+306,Laptop Stand,5,overall superb quality no complaints,positive
+307,Cable Organiser,4,my colleague recommended this best purchase this year,positive
+308,Monitor Light,4,my colleague recommended this absolutely love this product worth every penny,positive
+309,Mechanical Keyboard,5,bought this for my home office fast delivery and well packaged packaging was fine,positive
+310,Mechanical Keyboard,5,my colleague recommended this amazing quality fast shipping worth every penny,positive
+311,Wireless Headphones,5,in my opinion works perfectly out of the box,positive
+312,Cable Organiser,3,my colleague recommended this average quality for price,negative
+313,Webcam,5,overall best purchase this year,positive
+314,Mechanical Keyboard,5,in my opinion fast delivery and well packaged worth every penny,positive
+315,Webcam,3,overall delivery slow but product acceptable it is what it is,neutral
+316,Mouse Pad,1,after using it complete waste of money will contact seller,negative
+317,Wireless Headphones,5,tbh great build quality,positive
+318,Cable Organiser,3,been using it for a month decent enough for occasional use,neutral
+319,Wireless Headphones,4,honestly exceeded my expectations,positive
+320,Cable Organiser,1,my colleague recommended this never buying again will contact seller,negative
+321,Mechanical Keyboard,5,just arrived solid construction,positive
+322,Laptop Stand,3,received it yesterday it does the job nothing more,neutral
+323,Monitor Light,5,honestly very happy with this purchase worth every penny,positive
+324,Laptop Stand,4,received it yesterday fast delivery and well packaged,positive
+325,Laptop Stand,4,to be fair fast delivery and well packaged packaging was fine,positive
+326,USB Hub,5,received it yesterday exceeded my expectations,positive
+327,Cable Organiser,3,been using it for a month meets basic requirements,neutral
+328,Webcam,5,received it yesterday exceeded my expectations,positive
+329,USB Hub,2,been using it for a month complete waste of money do not buy,negative
+330,Webcam,3,bought this for my home office looks different from photo,neutral
+331,Mechanical Keyboard,2,bought this for my home office poor quality control defective,negative
+332,Mouse Pad,1,update after 3 months stopped working after two weeks very frustrating,negative
+333,Webcam,3,after using it looks different from photo,neutral
+334,USB Hub,5,just arrived exactly as described,positive
+335,Wireless Headphones,5,update after 3 months great build quality worth every penny,positive
+336,Cable Organiser,3,honestly nothing special but works fine nothing to complain about,neutral
+337,Monitor Light,1,update after 3 months not worth the price will contact seller,negative
+338,Laptop Stand,5,to be fair works perfectly out of the box,positive
+339,Webcam,1,been using it for a month poor quality control defective,negative
+340,Monitor Light,5,overall solid construction packaging was fine,positive
+341,Mechanical Keyboard,5,after using it perfect product highly satisfied,positive
+342,Cable Organiser,3,received it yesterday it does the job nothing more,neutral
+343,Cable Organiser,5,update after 3 months amazing quality fast shipping worth every penny,positive
+344,Cable Organiser,5,tbh solid construction,positive
+345,Webcam,3,been using it for a month looks different from photo,neutral
+346,Monitor Light,1,my colleague recommended this does not match description,negative
+347,Cable Organiser,5,after using it very happy with this purchase,positive
+348,Cable Organiser,3,honestly delivery slow but product acceptable it is what it is,neutral
+349,Monitor Light,5,after using it very happy with this purchase,positive
+350,Cable Organiser,1,to be fair complete waste of money,negative
+351,Mechanical Keyboard,2,received it yesterday not worth the price,positive
+352,USB Hub,5,bought this for my home office great build quality packaging was fine,positive
+353,Monitor Light,2,received it yesterday terrible customer service,negative
+354,Laptop Stand,3,received it yesterday decent enough for occasional use nothing to complain about,negative
+355,Wireless Headphones,1,to be fair stopped working after two weeks,negative
+356,Mouse Pad,1,to be fair arrived damaged very frustrating,negative
+357,Cable Organiser,3,honestly nothing special but works fine,neutral
+358,Cable Organiser,3,after using it average quality for price,neutral
+359,USB Hub,3,just arrived meets basic requirements,neutral
+360,Webcam,3,my colleague recommended this nothing special but works fine,neutral
+361,Wireless Headphones,5,in my opinion excellent value for money,neutral
+362,Wireless Headphones,3,tbh it does the job nothing more nothing to complain about,negative
+363,Wireless Headphones,4,to be fair best purchase this year,positive
+364,Monitor Light,2,honestly not worth the price,negative
+365,Mechanical Keyboard,5,update after 3 months excellent value for money shipping was quick,positive
+366,Cable Organiser,4,after using it exactly as described,positive
+367,USB Hub,4,my colleague recommended this outstanding performance great design,positive
+368,Wireless Headphones,1,my colleague recommended this cheaply made and flimsy,negative
+369,Mechanical Keyboard,5,after using it very happy with this purchase,positive
+370,Cable Organiser,5,been using it for a month exceeded my expectations,positive
+371,Webcam,5,been using it for a month would definitely recommend,positive
+372,Mouse Pad,5,received it yesterday works perfectly out of the box,positive
+373,Laptop Stand,1,honestly packaging terrible product scratched will contact seller,positive
+374,USB Hub,2,honestly not worth the price do not buy,negative
+375,Cable Organiser,3,received it yesterday meets basic requirements,neutral
+376,Cable Organiser,1,in my opinion packaging terrible product scratched,positive
+377,Cable Organiser,5,honestly amazing quality fast shipping,positive
+378,Webcam,5,update after 3 months perfect product highly satisfied,positive
+379,USB Hub,5,tbh best purchase this year,positive
+380,Monitor Light,5,just arrived excellent value for money packaging was fine,positive
+381,Cable Organiser,3,in my opinion decent enough for occasional use,neutral
+382,Mouse Pad,5,after using it excellent value for money worth every penny,positive
+383,Webcam,5,received it yesterday amazing quality fast shipping,positive
+384,Cable Organiser,2,tbh packaging terrible product scratched very frustrating,negative
+385,Laptop Stand,5,in my opinion solid construction worth every penny,positive
+386,Mechanical Keyboard,3,in my opinion average quality for price,neutral
+387,Monitor Light,5,been using it for a month amazing quality fast shipping,positive
+388,Laptop Stand,2,just arrived poor quality control defective,negative
+389,Laptop Stand,5,just arrived excellent value for money,positive
+390,Mouse Pad,1,received it yesterday packaging terrible product scratched,negative
+391,Webcam,1,in my opinion poor quality control defective,negative
+392,Mechanical Keyboard,2,honestly very disappointed with the quality,negative
+393,Mouse Pad,5,honestly perfect product highly satisfied worth every penny,positive
+394,Monitor Light,1,bought this for my home office cheaply made and flimsy,negative
+395,Mouse Pad,2,tbh packaging terrible product scratched,negative
+396,Wireless Headphones,5,in my opinion perfect product highly satisfied,positive
+397,USB Hub,4,after using it would definitely recommend,positive
+398,Webcam,3,bought this for my home office looks different from photo,negative
+399,Webcam,4,been using it for a month solid construction packaging was fine,positive
+400,Webcam,5,honestly exceeded my expectations,positive
+401,Mechanical Keyboard,5,bought this for my home office exceeded my expectations,positive
+402,Webcam,5,after using it outstanding performance great design,positive
+403,Laptop Stand,4,tbh best purchase this year,positive
+404,Laptop Stand,4,honestly exactly as described shipping was quick,positive
+405,Laptop Stand,5,overall great build quality,positive
+406,USB Hub,2,my colleague recommended this worst product I have bought,negative
+407,Webcam,5,after using it fast delivery and well packaged,positive
+408,Cable Organiser,3,to be fair average quality for price,neutral
+409,Monitor Light,2,to be fair does not match description,negative
+410,Mechanical Keyboard,5,received it yesterday best purchase this year packaging was fine,positive
+411,Webcam,1,to be fair terrible customer service,positive
+412,USB Hub,5,overall would definitely recommend packaging was fine,positive
+413,Webcam,4,in my opinion absolutely love this product,positive
+414,Monitor Light,4,been using it for a month solid construction worth every penny,positive
+415,Laptop Stand,4,to be fair great build quality shipping was quick,positive
+416,USB Hub,4,received it yesterday exactly as described,positive
+417,Mechanical Keyboard,5,received it yesterday excellent value for money,positive
+418,Mouse Pad,2,been using it for a month never buying again,negative
+419,Cable Organiser,2,update after 3 months battery life is terrible,negative
+420,Cable Organiser,2,received it yesterday poor quality control defective,negative
+421,Wireless Headphones,5,just arrived solid construction packaging was fine,positive
+422,Webcam,5,update after 3 months solid construction worth every penny,positive
+423,Mouse Pad,4,received it yesterday perfect product highly satisfied packaging was fine,positive
+424,Cable Organiser,5,been using it for a month absolutely love this product,neutral
+425,Cable Organiser,5,been using it for a month exactly as described packaging was fine,positive
+426,Mouse Pad,5,received it yesterday excellent value for money,positive
+427,Mechanical Keyboard,3,my colleague recommended this mediocre as expected,neutral
+428,Wireless Headphones,1,tbh terrible customer service,negative
+429,Webcam,4,to be fair exactly as described worth every penny,positive
+430,Webcam,5,honestly superb quality no complaints,positive
+431,Monitor Light,2,bought this for my home office broke on first use do not buy,negative
+432,Mechanical Keyboard,1,tbh worst product I have bought,negative
+433,Mechanical Keyboard,1,tbh worst product I have bought,negative
+434,Cable Organiser,5,to be fair amazing quality fast shipping,positive
+435,USB Hub,1,been using it for a month very disappointed with the quality,negative
+436,USB Hub,5,to be fair absolutely love this product,positive
+437,Mechanical Keyboard,4,my colleague recommended this outstanding performance great design,positive
+438,Laptop Stand,3,bought this for my home office average quality for price,neutral
+439,Mechanical Keyboard,2,overall very disappointed with the quality,positive
+440,Laptop Stand,5,my colleague recommended this very happy with this purchase packaging was fine,positive
+441,Mouse Pad,3,in my opinion nothing special but works fine it is what it is,neutral
+442,USB Hub,2,bought this for my home office stopped working after two weeks will contact seller,positive
+443,Laptop Stand,5,received it yesterday very happy with this purchase,positive
+444,Wireless Headphones,1,my colleague recommended this very disappointed with the quality,negative
+445,Mouse Pad,2,update after 3 months poor quality control defective will contact seller,negative
+446,Mouse Pad,1,bought this for my home office never buying again,negative
+447,Webcam,5,just arrived outstanding performance great design shipping was quick,positive
+448,Laptop Stand,3,after using it average quality for price it is what it is,negative
+449,Laptop Stand,5,received it yesterday exactly as described,positive
+450,Webcam,4,honestly fast delivery and well packaged,positive
+451,Mechanical Keyboard,3,bought this for my home office average quality for price,neutral
+452,Mouse Pad,1,received it yesterday worst product I have bought,negative
+453,Mechanical Keyboard,4,honestly fast delivery and well packaged shipping was quick,neutral
+454,Mouse Pad,5,received it yesterday exceeded my expectations,positive
+455,Wireless Headphones,5,honestly superb quality no complaints,positive
+456,Webcam,2,overall broke on first use,negative
+457,Webcam,4,update after 3 months exceeded my expectations,positive
+458,Wireless Headphones,4,after using it best purchase this year,positive
+459,Webcam,2,to be fair broke on first use will contact seller,negative
+460,Monitor Light,1,bought this for my home office does not match description,negative
+461,Mouse Pad,5,been using it for a month works perfectly out of the box shipping was quick,positive
+462,Laptop Stand,5,overall excellent value for money,positive
+463,USB Hub,1,bought this for my home office very disappointed with the quality,negative
+464,Laptop Stand,3,overall mediocre as expected,neutral
+465,Cable Organiser,5,received it yesterday amazing quality fast shipping packaging was fine,positive
+466,Mouse Pad,2,in my opinion terrible customer service do not buy,negative
+467,Laptop Stand,5,received it yesterday amazing quality fast shipping packaging was fine,positive
+468,Mechanical Keyboard,2,tbh terrible customer service will contact seller,negative
+469,Webcam,5,update after 3 months exactly as described shipping was quick,positive
+470,Webcam,1,in my opinion poor quality control defective very frustrating,negative
+471,Laptop Stand,5,received it yesterday great build quality,neutral
+472,Webcam,1,to be fair cheaply made and flimsy,negative
+473,Wireless Headphones,4,after using it absolutely love this product packaging was fine,positive
+474,Wireless Headphones,3,bought this for my home office looks different from photo,neutral
+475,Wireless Headphones,5,bought this for my home office exceeded my expectations,positive
+476,Mouse Pad,4,honestly amazing quality fast shipping packaging was fine,positive
+477,Cable Organiser,5,in my opinion would definitely recommend,positive
+478,Mouse Pad,5,update after 3 months works perfectly out of the box,positive
+479,Webcam,5,honestly exceeded my expectations,positive
+480,Monitor Light,5,to be fair would definitely recommend,neutral
+481,USB Hub,1,overall cheaply made and flimsy,negative
+482,Wireless Headphones,3,bought this for my home office it does the job nothing more it is what it is,neutral
+483,Mouse Pad,3,tbh nothing special but works fine,neutral
+484,Cable Organiser,3,just arrived looks different from photo,neutral
+485,Cable Organiser,1,update after 3 months stopped working after two weeks very frustrating,negative
+486,USB Hub,5,after using it solid construction,positive
+487,Monitor Light,3,honestly meets basic requirements,neutral
+488,Mouse Pad,3,received it yesterday decent enough for occasional use,neutral
+489,Monitor Light,3,bought this for my home office it does the job nothing more,neutral
+490,Wireless Headphones,4,honestly excellent value for money,positive
+491,Mechanical Keyboard,3,honestly nothing special but works fine nothing to complain about,neutral
+492,Mouse Pad,2,just arrived does not match description very frustrating,negative
+493,Mouse Pad,1,after using it returned immediately for refund,negative
+494,Mechanical Keyboard,5,to be fair exceeded my expectations worth every penny,positive
+495,Laptop Stand,4,overall perfect product highly satisfied packaging was fine,positive
+496,Monitor Light,2,after using it cheaply made and flimsy,negative
+497,Mechanical Keyboard,3,tbh delivery slow but product acceptable,neutral
+498,Mouse Pad,1,just arrived never buying again will contact seller,negative
+499,Laptop Stand,3,tbh decent enough for occasional use,neutral
+500,Laptop Stand,5,been using it for a month outstanding performance great design,positive
+501,Webcam,1,tbh worst product I have bought will contact seller,positive
+502,USB Hub,5,my colleague recommended this best purchase this year,positive
+503,Mechanical Keyboard,5,after using it excellent value for money,positive
+504,USB Hub,5,overall would definitely recommend,positive
+505,Mouse Pad,3,just arrived average quality for price,neutral
+506,Mouse Pad,5,been using it for a month very happy with this purchase,positive
+507,Monitor Light,5,been using it for a month superb quality no complaints,positive
+508,Mechanical Keyboard,2,been using it for a month battery life is terrible,negative
+509,Webcam,5,overall superb quality no complaints packaging was fine,positive
+510,Mouse Pad,4,honestly best purchase this year packaging was fine,positive
+511,USB Hub,1,been using it for a month never buying again do not buy,negative
+512,Monitor Light,3,received it yesterday looks different from photo,neutral
+513,Webcam,5,to be fair exactly as described,positive
+514,Monitor Light,5,bought this for my home office very happy with this purchase,positive
+515,Laptop Stand,2,after using it packaging terrible product scratched,negative
+516,Wireless Headphones,5,received it yesterday amazing quality fast shipping,positive
+517,USB Hub,1,tbh returned immediately for refund,negative
+518,Laptop Stand,2,been using it for a month arrived damaged do not buy,negative
+519,Laptop Stand,5,in my opinion best purchase this year,positive
+520,Wireless Headphones,1,honestly returned immediately for refund,negative
+521,Mouse Pad,5,my colleague recommended this superb quality no complaints,positive
+522,Mouse Pad,3,been using it for a month meets basic requirements,neutral
+523,Mechanical Keyboard,1,just arrived not worth the price will contact seller,negative
+524,Webcam,1,honestly never buying again,negative
+525,Webcam,5,my colleague recommended this works perfectly out of the box,positive
+526,USB Hub,3,just arrived delivery slow but product acceptable gets the job done,neutral
+527,Wireless Headphones,1,overall stopped working after two weeks,negative
+528,USB Hub,1,update after 3 months battery life is terrible,positive
+529,Mechanical Keyboard,3,after using it nothing special but works fine,neutral
+530,Mechanical Keyboard,5,in my opinion great build quality,positive
+531,Cable Organiser,3,my colleague recommended this average quality for price,neutral
+532,USB Hub,3,honestly mediocre as expected,neutral
+533,Mouse Pad,5,bought this for my home office superb quality no complaints,positive
+534,Mouse Pad,5,update after 3 months perfect product highly satisfied,positive
+535,Mouse Pad,1,received it yesterday never buying again,negative
+536,Monitor Light,4,tbh fast delivery and well packaged,positive
+537,Laptop Stand,2,tbh terrible customer service,negative
+538,USB Hub,1,after using it worst product I have bought,negative
+539,Webcam,1,overall poor quality control defective,negative
+540,Monitor Light,2,my colleague recommended this stopped working after two weeks,negative
+541,Wireless Headphones,1,been using it for a month packaging terrible product scratched very frustrating,negative
+542,Cable Organiser,3,bought this for my home office looks different from photo,neutral
+543,Mouse Pad,3,been using it for a month decent enough for occasional use,neutral
+544,Cable Organiser,1,been using it for a month terrible customer service,negative
+545,USB Hub,5,tbh exceeded my expectations,neutral
+546,Monitor Light,1,in my opinion poor quality control defective,negative
+547,Cable Organiser,4,overall solid construction,positive
+548,Mechanical Keyboard,4,overall excellent value for money,positive
+549,Wireless Headphones,5,to be fair absolutely love this product,positive
+550,Mechanical Keyboard,1,overall arrived damaged,negative
+551,Laptop Stand,5,bought this for my home office very happy with this purchase packaging was fine,positive
+552,Webcam,5,received it yesterday would definitely recommend worth every penny,positive
+553,Cable Organiser,3,overall decent enough for occasional use,neutral
+554,Cable Organiser,4,my colleague recommended this works perfectly out of the box,positive
+555,USB Hub,5,bought this for my home office perfect product highly satisfied,positive
+556,Wireless Headphones,3,bought this for my home office average quality for price,neutral
+557,Webcam,5,honestly amazing quality fast shipping,positive
+558,Monitor Light,5,after using it absolutely love this product,positive
+559,Wireless Headphones,5,overall fast delivery and well packaged,positive
+560,Monitor Light,5,been using it for a month amazing quality fast shipping,positive
+561,Webcam,5,overall excellent value for money shipping was quick,positive
+562,Cable Organiser,3,overall nothing special but works fine gets the job done,neutral
+563,Webcam,5,overall fast delivery and well packaged,positive
+564,USB Hub,1,in my opinion not worth the price very frustrating,negative
+565,Webcam,1,to be fair never buying again will contact seller,negative
+566,Mouse Pad,5,tbh absolutely love this product,positive
+567,Cable Organiser,4,received it yesterday works perfectly out of the box worth every penny,positive
+568,Wireless Headphones,2,been using it for a month stopped working after two weeks do not buy,negative
+569,Mechanical Keyboard,5,bought this for my home office perfect product highly satisfied,positive
+570,Cable Organiser,3,honestly it does the job nothing more gets the job done,neutral
+571,Mouse Pad,5,received it yesterday exceeded my expectations shipping was quick,positive
+572,Monitor Light,5,tbh would definitely recommend worth every penny,positive
+573,Webcam,5,tbh outstanding performance great design,neutral
+574,Webcam,5,just arrived very happy with this purchase worth every penny,positive
+575,Cable Organiser,5,received it yesterday fast delivery and well packaged packaging was fine,positive
+576,Laptop Stand,4,been using it for a month exactly as described,positive
+577,Mechanical Keyboard,2,tbh arrived damaged very frustrating,negative
+578,Mechanical Keyboard,2,bought this for my home office stopped working after two weeks,negative
+579,Cable Organiser,1,received it yesterday stopped working after two weeks,negative
+580,USB Hub,5,overall great build quality packaging was fine,positive
+581,USB Hub,1,received it yesterday stopped working after two weeks,negative
+582,Wireless Headphones,4,after using it exceeded my expectations,positive
+583,Wireless Headphones,5,been using it for a month outstanding performance great design worth every penny,positive
+584,Mechanical Keyboard,5,been using it for a month absolutely love this product shipping was quick,positive
+585,USB Hub,1,in my opinion poor quality control defective,negative
+586,Mechanical Keyboard,1,tbh stopped working after two weeks do not buy,negative
+587,Laptop Stand,5,bought this for my home office excellent value for money,neutral
+588,Wireless Headphones,1,in my opinion poor quality control defective,negative
+589,Cable Organiser,4,honestly great build quality shipping was quick,positive
+590,Webcam,5,in my opinion best purchase this year,positive
+591,Mechanical Keyboard,4,honestly works perfectly out of the box packaging was fine,neutral
+592,Webcam,5,after using it solid construction,positive
+593,USB Hub,1,just arrived returned immediately for refund,negative
+594,USB Hub,4,tbh perfect product highly satisfied worth every penny,positive
+595,Laptop Stand,5,received it yesterday works perfectly out of the box worth every penny,positive
+596,Cable Organiser,1,just arrived never buying again very frustrating,positive
+597,Mechanical Keyboard,5,update after 3 months excellent value for money packaging was fine,positive
+598,Webcam,4,received it yesterday excellent value for money,positive
+599,Webcam,5,my colleague recommended this absolutely love this product packaging was fine,positive
+600,Wireless Headphones,2,after using it arrived damaged will contact seller,negative
+601,USB Hub,4,been using it for a month perfect product highly satisfied,positive
+602,Monitor Light,5,tbh would definitely recommend worth every penny,positive
+603,Mouse Pad,5,update after 3 months best purchase this year worth every penny,positive
+604,Mouse Pad,3,overall nothing special but works fine,neutral
+605,Laptop Stand,2,in my opinion complete waste of money,negative
+606,Webcam,3,received it yesterday average quality for price,neutral
+607,Mechanical Keyboard,4,received it yesterday excellent value for money,positive
+608,Monitor Light,5,honestly absolutely love this product,positive
+609,Laptop Stand,5,in my opinion solid construction,positive
+610,Mouse Pad,4,update after 3 months superb quality no complaints,positive
+611,USB Hub,4,my colleague recommended this best purchase this year worth every penny,positive
+612,Laptop Stand,1,my colleague recommended this packaging terrible product scratched will contact seller,negative
+613,USB Hub,4,been using it for a month works perfectly out of the box packaging was fine,positive
+614,Wireless Headphones,5,after using it works perfectly out of the box worth every penny,positive
+615,Monitor Light,4,my colleague recommended this perfect product highly satisfied,positive
+616,Wireless Headphones,5,just arrived fast delivery and well packaged packaging was fine,positive
+617,Monitor Light,4,been using it for a month perfect product highly satisfied packaging was fine,positive
+618,Cable Organiser,5,tbh works perfectly out of the box,positive
+619,Webcam,2,overall cheaply made and flimsy,negative
+620,USB Hub,5,update after 3 months very happy with this purchase worth every penny,positive
+621,Laptop Stand,1,my colleague recommended this broke on first use,positive
+622,USB Hub,5,honestly absolutely love this product shipping was quick,positive
+623,Cable Organiser,5,update after 3 months would definitely recommend worth every penny,positive
+624,Monitor Light,5,in my opinion absolutely love this product packaging was fine,positive
+625,Mechanical Keyboard,5,bought this for my home office exactly as described,positive
+626,Cable Organiser,5,overall exactly as described,positive
+627,Mechanical Keyboard,3,update after 3 months delivery slow but product acceptable it is what it is,neutral
+628,USB Hub,3,after using it mediocre as expected,neutral
+629,Laptop Stand,3,to be fair nothing special but works fine gets the job done,neutral
+630,Wireless Headphones,3,honestly meets basic requirements,neutral
+631,Mechanical Keyboard,5,honestly solid construction,positive
+632,USB Hub,5,honestly excellent value for money packaging was fine,positive
+633,Cable Organiser,4,overall excellent value for money,positive
+634,Laptop Stand,3,update after 3 months decent enough for occasional use,neutral
+635,Laptop Stand,3,in my opinion looks different from photo,neutral
+636,Monitor Light,5,update after 3 months amazing quality fast shipping packaging was fine,positive
+637,Laptop Stand,5,honestly exceeded my expectations,positive
+638,Laptop Stand,1,in my opinion packaging terrible product scratched do not buy,negative
+639,Laptop Stand,5,been using it for a month absolutely love this product shipping was quick,positive
+640,Laptop Stand,4,to be fair outstanding performance great design,positive
+641,Webcam,3,just arrived meets basic requirements gets the job done,neutral
+642,Monitor Light,5,my colleague recommended this exceeded my expectations shipping was quick,positive
+643,Monitor Light,3,to be fair mediocre as expected,neutral
+644,Webcam,1,my colleague recommended this not worth the price,negative
+645,Mouse Pad,4,update after 3 months absolutely love this product worth every penny,positive
+646,Mechanical Keyboard,2,tbh battery life is terrible,negative
+647,Mouse Pad,3,tbh it does the job nothing more,neutral
+648,Webcam,5,after using it amazing quality fast shipping,positive
+649,Wireless Headphones,5,tbh exactly as described,positive
+650,Webcam,5,honestly amazing quality fast shipping,positive
+651,Mechanical Keyboard,2,after using it does not match description will contact seller,negative
+652,Webcam,5,in my opinion great build quality worth every penny,positive
+653,Laptop Stand,5,received it yesterday would definitely recommend,positive
+654,Laptop Stand,5,update after 3 months works perfectly out of the box,neutral
+655,Laptop Stand,3,received it yesterday meets basic requirements it is what it is,neutral
+656,Laptop Stand,5,honestly absolutely love this product packaging was fine,positive
+657,Webcam,5,my colleague recommended this outstanding performance great design,positive
+658,Laptop Stand,1,to be fair battery life is terrible will contact seller,negative
+659,Wireless Headphones,5,update after 3 months would definitely recommend shipping was quick,positive
+660,Mechanical Keyboard,1,in my opinion complete waste of money do not buy,negative
+661,Mouse Pad,5,just arrived superb quality no complaints packaging was fine,positive
+662,Laptop Stand,5,honestly works perfectly out of the box,positive
+663,Cable Organiser,5,to be fair amazing quality fast shipping,positive
+664,Cable Organiser,4,after using it best purchase this year packaging was fine,positive
+665,USB Hub,3,after using it mediocre as expected,neutral
+666,Monitor Light,4,tbh works perfectly out of the box,positive
+667,Mechanical Keyboard,5,received it yesterday works perfectly out of the box,positive
+668,USB Hub,5,honestly exactly as described shipping was quick,positive
+669,Cable Organiser,5,overall exceeded my expectations,positive
+670,Mouse Pad,2,after using it terrible customer service will contact seller,negative
+671,Mouse Pad,5,just arrived works perfectly out of the box,positive
+672,Cable Organiser,1,after using it poor quality control defective,negative
+673,USB Hub,5,my colleague recommended this excellent value for money,positive
+674,USB Hub,2,received it yesterday arrived damaged will contact seller,negative
+675,Cable Organiser,5,after using it exceeded my expectations,positive
+676,Cable Organiser,2,to be fair poor quality control defective,negative
+677,Mechanical Keyboard,5,received it yesterday superb quality no complaints worth every penny,positive
+678,Webcam,5,overall superb quality no complaints,positive
+679,Monitor Light,3,just arrived it does the job nothing more,neutral
+680,USB Hub,2,honestly complete waste of money,negative
+681,Mechanical Keyboard,2,been using it for a month cheaply made and flimsy,negative
+682,Laptop Stand,5,overall amazing quality fast shipping,positive
+683,Laptop Stand,4,been using it for a month exactly as described,positive
+684,Wireless Headphones,3,overall decent enough for occasional use,neutral
+685,Wireless Headphones,2,been using it for a month very disappointed with the quality will contact seller,negative
+686,Monitor Light,4,received it yesterday excellent value for money,positive
+687,Mechanical Keyboard,1,in my opinion complete waste of money,negative
+688,Laptop Stand,5,just arrived would definitely recommend,positive
+689,Cable Organiser,4,bought this for my home office would definitely recommend,positive
+690,Wireless Headphones,5,just arrived outstanding performance great design,positive
+691,Mouse Pad,1,received it yesterday battery life is terrible,negative
+692,Laptop Stand,4,update after 3 months works perfectly out of the box,neutral
+693,Webcam,5,my colleague recommended this fast delivery and well packaged,positive
+694,Monitor Light,5,my colleague recommended this amazing quality fast shipping,positive
+695,Monitor Light,3,to be fair looks different from photo,negative
+696,Monitor Light,2,after using it very disappointed with the quality,negative
+697,Laptop Stand,5,in my opinion perfect product highly satisfied shipping was quick,positive
+698,Mechanical Keyboard,1,my colleague recommended this not worth the price,negative
+699,Monitor Light,1,update after 3 months worst product I have bought will contact seller,negative
+700,Mechanical Keyboard,4,just arrived perfect product highly satisfied,positive
+701,Mechanical Keyboard,5,been using it for a month perfect product highly satisfied,positive
+702,USB Hub,4,to be fair outstanding performance great design,positive
+703,Mechanical Keyboard,1,bought this for my home office stopped working after two weeks,negative
+704,Mouse Pad,5,in my opinion excellent value for money shipping was quick,positive
+705,Cable Organiser,2,overall worst product I have bought,negative
+706,Laptop Stand,5,tbh absolutely love this product,positive
+707,Mouse Pad,3,just arrived nothing special but works fine,neutral
+708,Mouse Pad,3,update after 3 months mediocre as expected gets the job done,negative
+709,Mechanical Keyboard,3,after using it decent enough for occasional use it is what it is,neutral
+710,Monitor Light,5,bought this for my home office outstanding performance great design,positive
+711,USB Hub,2,tbh not worth the price,negative
+712,Monitor Light,5,received it yesterday exceeded my expectations,positive
+713,Cable Organiser,5,to be fair fast delivery and well packaged,positive
+714,Monitor Light,3,to be fair it does the job nothing more,neutral
+715,Mouse Pad,5,overall exactly as described,positive
+716,Laptop Stand,5,just arrived exceeded my expectations,neutral
+717,Wireless Headphones,5,tbh would definitely recommend,positive
+718,Cable Organiser,3,to be fair meets basic requirements,neutral
+719,Monitor Light,3,overall meets basic requirements,neutral
+720,Laptop Stand,4,bought this for my home office best purchase this year packaging was fine,positive
+721,Monitor Light,2,been using it for a month arrived damaged,positive
+722,Wireless Headphones,4,update after 3 months fast delivery and well packaged,neutral
+723,USB Hub,2,overall broke on first use,negative
+724,USB Hub,1,honestly complete waste of money very frustrating,negative
+725,Webcam,3,bought this for my home office average quality for price,neutral
+726,Wireless Headphones,5,overall fast delivery and well packaged worth every penny,positive
+727,Mechanical Keyboard,5,after using it great build quality,positive
+728,USB Hub,5,after using it solid construction,positive
+729,USB Hub,3,received it yesterday meets basic requirements,neutral
+730,Cable Organiser,3,to be fair nothing special but works fine,neutral
+731,Monitor Light,5,after using it great build quality,positive
+732,Laptop Stand,4,just arrived works perfectly out of the box,positive
+733,Webcam,5,overall amazing quality fast shipping,positive
+734,Mouse Pad,5,tbh outstanding performance great design,positive
+735,Monitor Light,1,received it yesterday not worth the price,negative
+736,Laptop Stand,4,to be fair exceeded my expectations,positive
+737,Laptop Stand,5,my colleague recommended this solid construction,positive
+738,Mouse Pad,5,after using it outstanding performance great design shipping was quick,positive
+739,Cable Organiser,3,been using it for a month looks different from photo,negative
+740,Mechanical Keyboard,2,just arrived battery life is terrible,negative
+741,Wireless Headphones,4,to be fair amazing quality fast shipping,positive
+742,Monitor Light,1,update after 3 months terrible customer service,negative
+743,Mechanical Keyboard,2,after using it very disappointed with the quality will contact seller,negative
+744,Laptop Stand,5,my colleague recommended this fast delivery and well packaged,positive
+745,Mechanical Keyboard,4,tbh works perfectly out of the box,positive
+746,USB Hub,3,honestly delivery slow but product acceptable,neutral
+747,Mouse Pad,5,update after 3 months great build quality,positive
+748,Mouse Pad,5,after using it outstanding performance great design worth every penny,positive
+749,Laptop Stand,1,to be fair battery life is terrible very frustrating,positive
+750,Wireless Headphones,1,just arrived very disappointed with the quality,negative
+751,Mechanical Keyboard,5,to be fair would definitely recommend worth every penny,positive
+752,Webcam,1,bought this for my home office cheaply made and flimsy will contact seller,negative
+753,USB Hub,4,tbh perfect product highly satisfied worth every penny,positive
+754,Laptop Stand,4,honestly best purchase this year,positive
+755,Mechanical Keyboard,3,update after 3 months meets basic requirements it is what it is,neutral
+756,USB Hub,1,overall terrible customer service,negative
+757,Monitor Light,4,my colleague recommended this fast delivery and well packaged worth every penny,positive
+758,USB Hub,3,overall it does the job nothing more,neutral
+759,Mechanical Keyboard,5,bought this for my home office very happy with this purchase,positive
+760,USB Hub,2,my colleague recommended this broke on first use,negative
+761,Cable Organiser,4,update after 3 months amazing quality fast shipping,positive
+762,Mouse Pad,3,bought this for my home office it does the job nothing more it is what it is,neutral
+763,Webcam,3,to be fair it does the job nothing more,neutral
+764,Laptop Stand,1,been using it for a month cheaply made and flimsy,negative
+765,Wireless Headphones,5,received it yesterday absolutely love this product,positive
+766,Laptop Stand,2,honestly poor quality control defective,negative
+767,Mechanical Keyboard,1,after using it stopped working after two weeks,negative
+768,Wireless Headphones,5,after using it solid construction worth every penny,positive
+769,Webcam,3,bought this for my home office mediocre as expected,neutral
+770,Wireless Headphones,2,my colleague recommended this terrible customer service,negative
+771,Wireless Headphones,4,overall amazing quality fast shipping shipping was quick,positive
+772,Webcam,1,received it yesterday very disappointed with the quality,negative
+773,Laptop Stand,5,honestly solid construction worth every penny,positive
+774,Mouse Pad,5,to be fair absolutely love this product,positive
+775,Laptop Stand,2,in my opinion poor quality control defective,negative
+776,USB Hub,3,tbh average quality for price,neutral
+777,Monitor Light,5,just arrived amazing quality fast shipping shipping was quick,positive
+778,Laptop Stand,4,overall exactly as described,positive
+779,Wireless Headphones,3,just arrived meets basic requirements,neutral
+780,Cable Organiser,5,just arrived absolutely love this product,positive
+781,Mechanical Keyboard,5,just arrived solid construction packaging was fine,positive
+782,Webcam,3,just arrived nothing special but works fine nothing to complain about,neutral
+783,Mechanical Keyboard,5,after using it amazing quality fast shipping,positive
+784,Laptop Stand,2,after using it packaging terrible product scratched,negative
+785,USB Hub,3,overall looks different from photo,neutral
+786,Mouse Pad,4,just arrived fast delivery and well packaged,positive
+787,USB Hub,5,my colleague recommended this solid construction,positive
+788,Cable Organiser,3,after using it decent enough for occasional use,neutral
+789,Mouse Pad,1,tbh arrived damaged,positive
+790,Mechanical Keyboard,5,update after 3 months amazing quality fast shipping,neutral
+791,Laptop Stand,5,tbh fast delivery and well packaged,positive
+792,USB Hub,3,just arrived average quality for price,neutral
+793,Mechanical Keyboard,4,honestly works perfectly out of the box,positive
+794,Webcam,2,after using it cheaply made and flimsy do not buy,negative
+795,Laptop Stand,3,received it yesterday looks different from photo,neutral
+796,Webcam,3,been using it for a month delivery slow but product acceptable,negative
+797,Mechanical Keyboard,5,just arrived solid construction,positive
+798,Wireless Headphones,5,been using it for a month superb quality no complaints,neutral
+799,Laptop Stand,1,overall battery life is terrible,negative
+800,Mechanical Keyboard,5,tbh would definitely recommend,positive
+801,Mouse Pad,4,just arrived superb quality no complaints,positive
+802,Mouse Pad,3,overall decent enough for occasional use,neutral
+803,Monitor Light,1,update after 3 months cheaply made and flimsy,positive
+804,Cable Organiser,2,my colleague recommended this terrible customer service,negative
+805,USB Hub,1,after using it very disappointed with the quality,negative
+806,Webcam,5,update after 3 months very happy with this purchase,positive
+807,Cable Organiser,1,tbh broke on first use do not buy,negative
+808,Mouse Pad,5,tbh would definitely recommend,positive
+809,Webcam,5,just arrived superb quality no complaints,positive
+810,Cable Organiser,1,in my opinion arrived damaged will contact seller,negative
+811,Cable Organiser,5,after using it amazing quality fast shipping shipping was quick,positive
+812,USB Hub,5,to be fair superb quality no complaints shipping was quick,positive
+813,Mouse Pad,5,my colleague recommended this absolutely love this product,positive
+814,Mechanical Keyboard,5,update after 3 months best purchase this year,positive
+815,Mouse Pad,2,been using it for a month cheaply made and flimsy,negative
+816,Laptop Stand,3,overall decent enough for occasional use,neutral
+817,Laptop Stand,1,to be fair terrible customer service,negative
+818,USB Hub,4,my colleague recommended this excellent value for money shipping was quick,positive
+819,Laptop Stand,5,bought this for my home office superb quality no complaints,positive
+820,Webcam,1,bought this for my home office packaging terrible product scratched will contact seller,negative
+821,Mechanical Keyboard,5,been using it for a month works perfectly out of the box shipping was quick,positive
+822,Monitor Light,4,bought this for my home office excellent value for money,positive
+823,Mechanical Keyboard,2,update after 3 months very disappointed with the quality very frustrating,negative
+824,Cable Organiser,5,my colleague recommended this would definitely recommend shipping was quick,positive
+825,Monitor Light,4,after using it works perfectly out of the box,positive
+826,Monitor Light,3,update after 3 months nothing special but works fine it is what it is,neutral
+827,USB Hub,1,been using it for a month stopped working after two weeks will contact seller,negative
+828,Webcam,1,been using it for a month poor quality control defective,negative
+829,Monitor Light,2,honestly packaging terrible product scratched will contact seller,negative
+830,Webcam,3,to be fair looks different from photo gets the job done,neutral
+831,Webcam,4,to be fair excellent value for money,positive
+832,Mouse Pad,3,been using it for a month mediocre as expected,neutral
+833,Laptop Stand,3,in my opinion looks different from photo,neutral
+834,Laptop Stand,3,honestly average quality for price,neutral
+835,Wireless Headphones,2,tbh broke on first use do not buy,negative
+836,Laptop Stand,4,update after 3 months superb quality no complaints,neutral
+837,Laptop Stand,5,bought this for my home office amazing quality fast shipping,positive
+838,Mechanical Keyboard,5,after using it excellent value for money packaging was fine,positive
+839,Monitor Light,4,in my opinion exceeded my expectations,positive
+840,Mouse Pad,1,my colleague recommended this very disappointed with the quality very frustrating,negative
+841,Webcam,5,just arrived best purchase this year,positive
+842,Mouse Pad,5,overall superb quality no complaints packaging was fine,neutral
+843,Monitor Light,5,tbh solid construction,positive
+844,Webcam,5,been using it for a month absolutely love this product,positive
+845,Webcam,3,bought this for my home office mediocre as expected,neutral
+846,Webcam,1,my colleague recommended this poor quality control defective,positive
+847,Monitor Light,5,update after 3 months excellent value for money,positive
+848,Cable Organiser,1,to be fair stopped working after two weeks,negative
+849,Laptop Stand,5,been using it for a month very happy with this purchase,neutral
+850,Mechanical Keyboard,4,to be fair superb quality no complaints worth every penny,positive
+851,Webcam,5,to be fair exceeded my expectations worth every penny,positive
+852,Webcam,5,my colleague recommended this works perfectly out of the box,positive
+853,Monitor Light,5,bought this for my home office superb quality no complaints worth every penny,positive
+854,Mouse Pad,3,update after 3 months decent enough for occasional use it is what it is,neutral
+855,Mouse Pad,5,update after 3 months exceeded my expectations worth every penny,positive
+856,Laptop Stand,5,received it yesterday very happy with this purchase,positive
+857,Wireless Headphones,4,overall exceeded my expectations,positive
+858,Cable Organiser,1,update after 3 months arrived damaged,positive
+859,Mechanical Keyboard,5,in my opinion would definitely recommend shipping was quick,positive
+860,Monitor Light,5,bought this for my home office superb quality no complaints,positive
+861,Wireless Headphones,4,after using it superb quality no complaints,positive
+862,Mechanical Keyboard,4,overall exactly as described,positive
+863,Wireless Headphones,3,to be fair looks different from photo nothing to complain about,neutral
+864,Laptop Stand,3,to be fair delivery slow but product acceptable,neutral
+865,Wireless Headphones,2,just arrived broke on first use very frustrating,negative
+866,Mouse Pad,5,just arrived exceeded my expectations,positive
+867,Mouse Pad,5,update after 3 months fast delivery and well packaged,positive
+868,Wireless Headphones,3,update after 3 months average quality for price,neutral
+869,Laptop Stand,5,in my opinion superb quality no complaints,neutral
+870,Laptop Stand,4,bought this for my home office amazing quality fast shipping,positive
+871,Monitor Light,5,received it yesterday best purchase this year worth every penny,positive
+872,Mechanical Keyboard,3,just arrived average quality for price,neutral
+873,Monitor Light,4,to be fair exceeded my expectations,positive
+874,Monitor Light,5,overall exactly as described,positive
+875,Mouse Pad,5,honestly exceeded my expectations,positive
+876,Cable Organiser,4,update after 3 months works perfectly out of the box,positive
+877,USB Hub,5,overall works perfectly out of the box worth every penny,positive
+878,Laptop Stand,5,bought this for my home office perfect product highly satisfied shipping was quick,positive
+879,Cable Organiser,3,just arrived it does the job nothing more gets the job done,neutral
+880,Monitor Light,5,just arrived absolutely love this product,positive
+881,Webcam,3,my colleague recommended this meets basic requirements,neutral
+882,Cable Organiser,5,bought this for my home office absolutely love this product,positive
+883,Mechanical Keyboard,5,overall solid construction,positive
+884,Wireless Headphones,5,in my opinion perfect product highly satisfied,positive
+885,Mouse Pad,5,after using it absolutely love this product,positive
+886,Cable Organiser,4,to be fair absolutely love this product packaging was fine,positive
+887,Monitor Light,5,honestly fast delivery and well packaged shipping was quick,positive
+888,Monitor Light,4,in my opinion works perfectly out of the box,positive
+889,Laptop Stand,4,been using it for a month fast delivery and well packaged,positive
+890,USB Hub,1,after using it not worth the price do not buy,negative
+891,Laptop Stand,3,to be fair mediocre as expected,neutral
+892,Monitor Light,1,tbh complete waste of money do not buy,negative
+893,Wireless Headphones,3,overall delivery slow but product acceptable nothing to complain about,negative
+894,Mechanical Keyboard,3,to be fair mediocre as expected,neutral
+895,Mechanical Keyboard,1,been using it for a month arrived damaged,negative
+896,Laptop Stand,2,just arrived broke on first use,negative
+897,Cable Organiser,3,honestly it does the job nothing more,neutral
+898,Monitor Light,4,honestly solid construction,positive
+899,USB Hub,5,after using it best purchase this year,positive
+900,Webcam,3,to be fair nothing special but works fine,neutral
+901,Mouse Pad,4,just arrived solid construction,positive
+902,Laptop Stand,5,tbh absolutely love this product worth every penny,positive
+903,Cable Organiser,5,overall very happy with this purchase,positive
+904,USB Hub,3,to be fair decent enough for occasional use it is what it is,neutral
+905,Laptop Stand,3,to be fair mediocre as expected,neutral
+906,Mechanical Keyboard,4,update after 3 months superb quality no complaints,positive
+907,Mechanical Keyboard,2,my colleague recommended this returned immediately for refund,negative
+908,USB Hub,5,update after 3 months solid construction,positive
+909,Monitor Light,5,in my opinion excellent value for money,positive
+910,Wireless Headphones,2,overall broke on first use,negative
+911,USB Hub,5,overall great build quality,positive
+912,Monitor Light,5,overall excellent value for money packaging was fine,positive
+913,Monitor Light,5,just arrived best purchase this year,positive
+914,Cable Organiser,5,just arrived great build quality worth every penny,positive
+915,USB Hub,1,update after 3 months stopped working after two weeks,negative
+916,Wireless Headphones,5,in my opinion superb quality no complaints worth every penny,positive
+917,Monitor Light,4,to be fair amazing quality fast shipping,positive
+918,Mouse Pad,5,received it yesterday outstanding performance great design,positive
+919,Webcam,5,bought this for my home office amazing quality fast shipping worth every penny,neutral
+920,Mechanical Keyboard,3,to be fair nothing special but works fine,neutral
+921,Laptop Stand,4,after using it exceeded my expectations,positive
+922,Wireless Headphones,5,tbh excellent value for money,positive
+923,Mouse Pad,5,in my opinion exceeded my expectations,positive
+924,Mechanical Keyboard,3,update after 3 months it does the job nothing more,neutral
+925,USB Hub,5,bought this for my home office very happy with this purchase,positive
+926,USB Hub,5,after using it very happy with this purchase,neutral
+927,Webcam,1,bought this for my home office not worth the price,negative
+928,Mouse Pad,2,my colleague recommended this complete waste of money,negative
+929,USB Hub,5,after using it superb quality no complaints shipping was quick,neutral
+930,USB Hub,3,bought this for my home office looks different from photo gets the job done,neutral
+931,Wireless Headphones,3,tbh mediocre as expected it is what it is,neutral
+932,Monitor Light,3,been using it for a month decent enough for occasional use it is what it is,neutral
+933,USB Hub,3,tbh it does the job nothing more,neutral
+934,Cable Organiser,5,to be fair perfect product highly satisfied,positive
+935,Mechanical Keyboard,3,honestly it does the job nothing more,neutral
+936,Mechanical Keyboard,3,tbh mediocre as expected,neutral
+937,Monitor Light,1,bought this for my home office returned immediately for refund very frustrating,negative
+938,Mechanical Keyboard,2,to be fair poor quality control defective,negative
+939,Webcam,1,update after 3 months poor quality control defective,negative
+940,Monitor Light,4,in my opinion exactly as described,positive
+941,Cable Organiser,2,to be fair broke on first use,negative
+942,Laptop Stand,3,been using it for a month delivery slow but product acceptable,neutral
+943,Mechanical Keyboard,4,honestly would definitely recommend,positive
+944,Cable Organiser,5,honestly would definitely recommend,positive
+945,Laptop Stand,1,just arrived complete waste of money,negative
+946,Cable Organiser,5,update after 3 months excellent value for money worth every penny,positive
+947,Laptop Stand,3,been using it for a month it does the job nothing more,neutral
+948,Webcam,2,update after 3 months not worth the price,negative
+949,Monitor Light,3,update after 3 months it does the job nothing more,neutral
+950,Wireless Headphones,2,overall broke on first use,negative
+951,Mechanical Keyboard,3,after using it nothing special but works fine,neutral
+952,USB Hub,5,honestly exactly as described worth every penny,positive
+953,Wireless Headphones,4,in my opinion best purchase this year worth every penny,positive
+954,Wireless Headphones,2,bought this for my home office stopped working after two weeks,negative
+955,Webcam,1,received it yesterday cheaply made and flimsy do not buy,negative
+956,Webcam,3,honestly average quality for price gets the job done,neutral
+957,Wireless Headphones,4,received it yesterday best purchase this year worth every penny,positive
+958,Mechanical Keyboard,2,received it yesterday cheaply made and flimsy,positive
+959,Mechanical Keyboard,3,to be fair delivery slow but product acceptable,neutral
+960,Mouse Pad,5,in my opinion exceeded my expectations,positive
+961,Cable Organiser,5,update after 3 months best purchase this year,positive
+962,Mechanical Keyboard,2,been using it for a month returned immediately for refund very frustrating,negative
+963,Cable Organiser,3,after using it looks different from photo,neutral
+964,Mouse Pad,4,been using it for a month would definitely recommend worth every penny,positive
+965,Cable Organiser,5,received it yesterday fast delivery and well packaged,positive
+966,Cable Organiser,5,just arrived works perfectly out of the box,positive
+967,Laptop Stand,1,overall terrible customer service very frustrating,negative
+968,Monitor Light,5,to be fair very happy with this purchase,positive
+969,Cable Organiser,1,just arrived poor quality control defective,negative
+970,Cable Organiser,3,bought this for my home office average quality for price nothing to complain about,neutral
+971,Laptop Stand,5,been using it for a month solid construction,neutral
+972,Cable Organiser,1,update after 3 months broke on first use,positive
+973,Laptop Stand,4,overall works perfectly out of the box,positive
+974,Monitor Light,1,tbh complete waste of money,negative
+975,Monitor Light,5,update after 3 months exactly as described shipping was quick,positive
+976,Mechanical Keyboard,3,honestly average quality for price,neutral
+977,Mechanical Keyboard,4,bought this for my home office works perfectly out of the box packaging was fine,positive
+978,Mechanical Keyboard,3,update after 3 months decent enough for occasional use,neutral
+979,Mouse Pad,4,overall would definitely recommend,positive
+980,Laptop Stand,5,to be fair absolutely love this product packaging was fine,positive
+981,USB Hub,4,honestly outstanding performance great design,positive
+982,Laptop Stand,3,in my opinion decent enough for occasional use,neutral
+983,Mouse Pad,1,bought this for my home office terrible customer service,negative
+984,Mouse Pad,3,update after 3 months looks different from photo,negative
+985,Mechanical Keyboard,4,overall exceeded my expectations,positive
+986,Monitor Light,1,tbh packaging terrible product scratched,negative
+987,Mechanical Keyboard,4,received it yesterday works perfectly out of the box,positive
+988,Webcam,5,bought this for my home office fast delivery and well packaged,positive
+989,Mechanical Keyboard,1,my colleague recommended this never buying again,negative
+990,Wireless Headphones,5,after using it works perfectly out of the box,positive
+991,USB Hub,2,after using it packaging terrible product scratched,negative
+992,Mechanical Keyboard,1,overall worst product I have bought will contact seller,negative
+993,Monitor Light,5,to be fair great build quality,positive
+994,Cable Organiser,1,in my opinion worst product I have bought will contact seller,negative
+995,Cable Organiser,5,after using it would definitely recommend,positive
+996,Mechanical Keyboard,4,honestly exceeded my expectations,positive
+997,Mouse Pad,5,after using it outstanding performance great design,positive
+998,Mouse Pad,1,bought this for my home office arrived damaged,negative
+999,Webcam,3,just arrived decent enough for occasional use,neutral
+1000,Mechanical Keyboard,5,received it yesterday perfect product highly satisfied,positive
+1001,Mechanical Keyboard,5,received it yesterday excellent value for money worth every penny,positive
+1002,Mechanical Keyboard,5,in my opinion outstanding performance great design,positive
+1003,Mechanical Keyboard,5,received it yesterday absolutely love this product shipping was quick,positive
+1004,USB Hub,3,overall nothing special but works fine nothing to complain about,neutral
+1005,Laptop Stand,5,tbh solid construction,positive
+1006,USB Hub,4,bought this for my home office best purchase this year,positive
+1007,Cable Organiser,1,overall never buying again,negative
+1008,USB Hub,3,just arrived average quality for price,neutral
+1009,Cable Organiser,3,after using it meets basic requirements,neutral
+1010,Wireless Headphones,4,been using it for a month works perfectly out of the box worth every penny,positive
+1011,Cable Organiser,3,just arrived looks different from photo,neutral
+1012,Wireless Headphones,3,just arrived average quality for price,neutral
+1013,Laptop Stand,1,in my opinion not worth the price,negative
+1014,Cable Organiser,3,after using it looks different from photo,neutral
+1015,Monitor Light,1,tbh arrived damaged do not buy,negative
+1016,Monitor Light,5,to be fair great build quality,positive
+1017,Cable Organiser,5,received it yesterday outstanding performance great design shipping was quick,positive
+1018,Wireless Headphones,2,tbh complete waste of money,negative
+1019,Cable Organiser,5,after using it very happy with this purchase,positive
+1020,USB Hub,5,tbh exactly as described shipping was quick,positive
+1021,Wireless Headphones,5,to be fair exactly as described worth every penny,positive
+1022,Mechanical Keyboard,5,to be fair amazing quality fast shipping,positive
+1023,USB Hub,3,bought this for my home office decent enough for occasional use,neutral
+1024,Cable Organiser,5,in my opinion outstanding performance great design shipping was quick,positive
+1025,Mouse Pad,3,bought this for my home office looks different from photo,neutral
+1026,Wireless Headphones,5,received it yesterday works perfectly out of the box,positive
+1027,Monitor Light,4,overall solid construction,positive
+1028,Laptop Stand,5,in my opinion works perfectly out of the box packaging was fine,positive
+1029,Mouse Pad,3,honestly mediocre as expected,negative
+1030,Mouse Pad,2,in my opinion never buying again will contact seller,negative
+1031,Monitor Light,4,update after 3 months fast delivery and well packaged,positive
+1032,Mechanical Keyboard,5,after using it superb quality no complaints packaging was fine,positive
+1033,Monitor Light,3,to be fair mediocre as expected it is what it is,neutral
+1034,Monitor Light,5,bought this for my home office perfect product highly satisfied packaging was fine,positive
+1035,Wireless Headphones,5,to be fair fast delivery and well packaged packaging was fine,positive
+1036,Wireless Headphones,4,my colleague recommended this absolutely love this product,positive
+1037,Cable Organiser,1,after using it never buying again,negative
+1038,Mouse Pad,1,honestly broke on first use,positive
+1039,Laptop Stand,5,to be fair superb quality no complaints,positive
+1040,Monitor Light,5,my colleague recommended this excellent value for money,positive
+1041,Cable Organiser,5,update after 3 months would definitely recommend,positive
+1042,Mechanical Keyboard,3,just arrived mediocre as expected,neutral
+1043,Monitor Light,1,tbh terrible customer service will contact seller,negative
+1044,Webcam,5,been using it for a month absolutely love this product,positive
+1045,Cable Organiser,4,my colleague recommended this solid construction shipping was quick,neutral
+1046,Webcam,1,after using it cheaply made and flimsy will contact seller,negative
+1047,Laptop Stand,3,my colleague recommended this meets basic requirements it is what it is,neutral
+1048,Monitor Light,2,in my opinion never buying again very frustrating,negative
+1049,Webcam,4,been using it for a month excellent value for money,neutral
+1050,Cable Organiser,5,tbh works perfectly out of the box,positive
+1051,USB Hub,3,tbh delivery slow but product acceptable,neutral
+1052,Cable Organiser,3,tbh meets basic requirements,neutral
+1053,Monitor Light,5,been using it for a month great build quality packaging was fine,positive
+1054,Mechanical Keyboard,4,bought this for my home office perfect product highly satisfied,positive
+1055,Mechanical Keyboard,1,honestly very disappointed with the quality,negative
+1056,Cable Organiser,1,to be fair complete waste of money,negative
+1057,Laptop Stand,2,after using it cheaply made and flimsy will contact seller,positive
+1058,Mouse Pad,3,to be fair it does the job nothing more,neutral
+1059,Cable Organiser,5,to be fair best purchase this year shipping was quick,positive
+1060,Webcam,4,after using it would definitely recommend packaging was fine,positive
+1061,Cable Organiser,4,bought this for my home office very happy with this purchase,positive
+1062,Webcam,5,received it yesterday superb quality no complaints,positive
+1063,Monitor Light,5,after using it fast delivery and well packaged,neutral
+1064,Wireless Headphones,5,just arrived exactly as described,positive
+1065,Laptop Stand,2,update after 3 months battery life is terrible do not buy,positive
+1066,Wireless Headphones,4,to be fair excellent value for money,positive
+1067,Monitor Light,5,my colleague recommended this absolutely love this product shipping was quick,positive
+1068,Webcam,1,honestly very disappointed with the quality,negative
+1069,USB Hub,4,after using it exactly as described,positive
+1070,Webcam,3,overall mediocre as expected,neutral
+1071,Webcam,1,my colleague recommended this complete waste of money,positive
+1072,Mouse Pad,1,bought this for my home office poor quality control defective,negative
+1073,Webcam,1,been using it for a month does not match description,positive
+1074,Laptop Stand,3,just arrived mediocre as expected,neutral
+1075,Monitor Light,3,tbh looks different from photo gets the job done,neutral
+1076,Mouse Pad,2,bought this for my home office poor quality control defective will contact seller,positive
+1077,Mechanical Keyboard,3,in my opinion it does the job nothing more,neutral
+1078,Mouse Pad,5,tbh fast delivery and well packaged,positive
+1079,Cable Organiser,5,just arrived amazing quality fast shipping worth every penny,positive
+1080,Monitor Light,1,overall battery life is terrible,negative
+1081,Mouse Pad,5,been using it for a month great build quality shipping was quick,positive
+1082,Mechanical Keyboard,5,bought this for my home office best purchase this year,positive
+1083,Webcam,1,received it yesterday very disappointed with the quality very frustrating,negative
+1084,USB Hub,5,update after 3 months exceeded my expectations,positive
+1085,Monitor Light,2,just arrived terrible customer service,negative
+1086,Mouse Pad,5,honestly works perfectly out of the box,positive
+1087,Webcam,5,after using it absolutely love this product shipping was quick,positive
+1088,Wireless Headphones,3,honestly delivery slow but product acceptable,neutral
+1089,Cable Organiser,2,tbh arrived damaged,negative
+1090,Cable Organiser,3,just arrived mediocre as expected,negative
+1091,Laptop Stand,3,overall mediocre as expected,neutral
+1092,Mechanical Keyboard,4,in my opinion superb quality no complaints,positive
+1093,Monitor Light,5,after using it outstanding performance great design packaging was fine,positive
+1094,Laptop Stand,5,received it yesterday would definitely recommend packaging was fine,positive
+1095,Wireless Headphones,5,been using it for a month great build quality,positive
+1096,Monitor Light,5,in my opinion fast delivery and well packaged,positive
+1097,Mechanical Keyboard,4,bought this for my home office perfect product highly satisfied,positive
+1098,Mouse Pad,3,been using it for a month looks different from photo,neutral
+1099,Wireless Headphones,5,to be fair very happy with this purchase,positive
+1100,Cable Organiser,1,received it yesterday battery life is terrible do not buy,negative
+1101,Monitor Light,3,after using it average quality for price nothing to complain about,neutral
+1102,Mouse Pad,4,my colleague recommended this best purchase this year,positive
+1103,Cable Organiser,5,received it yesterday fast delivery and well packaged,positive
+1104,Mechanical Keyboard,5,been using it for a month outstanding performance great design,positive
+1105,Mechanical Keyboard,5,overall perfect product highly satisfied shipping was quick,positive
+1106,Laptop Stand,1,in my opinion returned immediately for refund,negative
+1107,Laptop Stand,1,honestly broke on first use,positive
+1108,Laptop Stand,5,in my opinion superb quality no complaints packaging was fine,positive
+1109,Wireless Headphones,5,just arrived superb quality no complaints,positive
+1110,USB Hub,4,my colleague recommended this exactly as described,positive
+1111,USB Hub,5,in my opinion perfect product highly satisfied shipping was quick,positive
+1112,USB Hub,1,received it yesterday terrible customer service will contact seller,negative
+1113,Monitor Light,3,to be fair average quality for price gets the job done,neutral
+1114,Monitor Light,5,just arrived excellent value for money,positive
+1115,Wireless Headphones,4,received it yesterday excellent value for money,positive
+1116,Webcam,4,update after 3 months amazing quality fast shipping,positive
+1117,Monitor Light,5,update after 3 months fast delivery and well packaged packaging was fine,positive
+1118,Monitor Light,1,in my opinion very disappointed with the quality,negative
+1119,Monitor Light,5,my colleague recommended this exceeded my expectations,positive
+1120,Monitor Light,5,honestly outstanding performance great design,positive
+1121,Mouse Pad,3,bought this for my home office looks different from photo it is what it is,neutral
+1122,Wireless Headphones,5,update after 3 months would definitely recommend,positive
+1123,Wireless Headphones,3,tbh mediocre as expected,neutral
+1124,Webcam,3,after using it nothing special but works fine,neutral
+1125,USB Hub,3,in my opinion average quality for price,neutral
+1126,Mouse Pad,3,update after 3 months delivery slow but product acceptable,neutral
+1127,Cable Organiser,4,bought this for my home office superb quality no complaints,positive
+1128,Wireless Headphones,5,bought this for my home office outstanding performance great design shipping was quick,positive
+1129,Wireless Headphones,5,overall perfect product highly satisfied shipping was quick,positive
+1130,Mechanical Keyboard,1,been using it for a month terrible customer service,negative
+1131,Laptop Stand,5,bought this for my home office fast delivery and well packaged worth every penny,positive
+1132,Laptop Stand,1,just arrived arrived damaged will contact seller,negative
+1133,Mechanical Keyboard,3,to be fair delivery slow but product acceptable,neutral
+1134,Monitor Light,5,tbh outstanding performance great design,positive
+1135,Monitor Light,4,update after 3 months outstanding performance great design,positive
+1136,Mouse Pad,5,to be fair exceeded my expectations,positive
+1137,Laptop Stand,4,after using it excellent value for money,positive
+1138,Mechanical Keyboard,5,update after 3 months very happy with this purchase,positive
+1139,Laptop Stand,1,overall cheaply made and flimsy,negative
+1140,Mouse Pad,5,update after 3 months absolutely love this product,positive
+1141,Cable Organiser,1,received it yesterday not worth the price,negative
+1142,Mouse Pad,5,in my opinion exceeded my expectations,positive
+1143,Mechanical Keyboard,4,been using it for a month very happy with this purchase shipping was quick,positive
+1144,Wireless Headphones,5,honestly would definitely recommend shipping was quick,positive
+1145,Monitor Light,3,just arrived looks different from photo,neutral
+1146,Cable Organiser,5,overall exceeded my expectations,positive
+1147,USB Hub,2,just arrived terrible customer service,negative
+1148,Cable Organiser,4,after using it exactly as described,positive
+1149,Mouse Pad,5,update after 3 months would definitely recommend,positive
+1150,USB Hub,1,my colleague recommended this stopped working after two weeks,negative
+1151,Wireless Headphones,2,to be fair very disappointed with the quality,positive
+1152,Monitor Light,3,overall meets basic requirements,neutral
+1153,Cable Organiser,5,received it yesterday absolutely love this product packaging was fine,positive
+1154,Wireless Headphones,1,bought this for my home office packaging terrible product scratched will contact seller,negative
+1155,Webcam,5,received it yesterday superb quality no complaints packaging was fine,positive
+1156,Monitor Light,2,in my opinion arrived damaged,negative
+1157,Mechanical Keyboard,2,just arrived not worth the price do not buy,negative
+1158,Webcam,5,tbh fast delivery and well packaged worth every penny,positive
+1159,Monitor Light,5,tbh very happy with this purchase,neutral
+1160,Cable Organiser,4,to be fair fast delivery and well packaged,positive
+1161,Webcam,5,bought this for my home office exactly as described,positive
+1162,Cable Organiser,4,update after 3 months exactly as described,positive
+1163,Mechanical Keyboard,5,overall amazing quality fast shipping,positive
+1164,Mechanical Keyboard,4,after using it great build quality,positive
+1165,Mouse Pad,2,bought this for my home office very disappointed with the quality very frustrating,negative
+1166,Cable Organiser,5,received it yesterday absolutely love this product,positive
+1167,Laptop Stand,5,to be fair solid construction,positive
+1168,Monitor Light,5,in my opinion fast delivery and well packaged,positive
+1169,Monitor Light,5,my colleague recommended this superb quality no complaints,positive
+1170,Webcam,1,just arrived packaging terrible product scratched,negative
+1171,Monitor Light,1,been using it for a month cheaply made and flimsy,negative
+1172,Mechanical Keyboard,5,after using it outstanding performance great design,positive
+1173,Laptop Stand,5,in my opinion best purchase this year,positive
+1174,Laptop Stand,1,in my opinion terrible customer service,negative
+1175,Mechanical Keyboard,1,just arrived cheaply made and flimsy,negative
+1176,Webcam,3,bought this for my home office looks different from photo,neutral
+1177,Webcam,2,just arrived worst product I have bought,negative
+1178,Mouse Pad,1,bought this for my home office returned immediately for refund,negative
+1179,Cable Organiser,5,in my opinion solid construction,positive
+1180,Monitor Light,2,received it yesterday arrived damaged,negative
+1181,Mechanical Keyboard,5,to be fair exceeded my expectations shipping was quick,positive
+1182,Monitor Light,5,just arrived best purchase this year worth every penny,positive
+1183,Webcam,4,my colleague recommended this perfect product highly satisfied worth every penny,positive
+1184,Monitor Light,4,my colleague recommended this works perfectly out of the box,positive
+1185,Mouse Pad,3,just arrived nothing special but works fine nothing to complain about,neutral
+1186,Webcam,2,just arrived very disappointed with the quality,negative
+1187,Laptop Stand,5,after using it superb quality no complaints,positive
+1188,Mouse Pad,2,bought this for my home office not worth the price,negative
+1189,Cable Organiser,5,honestly exactly as described packaging was fine,positive
+1190,Laptop Stand,3,my colleague recommended this decent enough for occasional use,neutral
+1191,Laptop Stand,3,overall decent enough for occasional use,neutral
+1192,Webcam,5,tbh perfect product highly satisfied worth every penny,positive
+1193,Mechanical Keyboard,1,in my opinion terrible customer service,negative
+1194,Mechanical Keyboard,2,tbh broke on first use will contact seller,negative
+1195,Mouse Pad,4,just arrived great build quality,positive
+1196,Mechanical Keyboard,5,honestly amazing quality fast shipping worth every penny,neutral
+1197,Laptop Stand,5,received it yesterday absolutely love this product,positive
+1198,Mouse Pad,5,received it yesterday solid construction,positive
+1199,Monitor Light,3,update after 3 months average quality for price,neutral
+1200,Cable Organiser,3,just arrived average quality for price,neutral
+1201,Cable Organiser,5,to be fair fast delivery and well packaged,positive
+1202,Laptop Stand,4,received it yesterday absolutely love this product,positive
+1203,Cable Organiser,2,after using it terrible customer service,negative
+1204,USB Hub,5,in my opinion superb quality no complaints packaging was fine,positive
+1205,Webcam,2,update after 3 months battery life is terrible very frustrating,negative
+1206,Wireless Headphones,4,update after 3 months fast delivery and well packaged,positive
+1207,Laptop Stand,3,after using it meets basic requirements nothing to complain about,neutral
+1208,Wireless Headphones,5,my colleague recommended this outstanding performance great design,positive
+1209,Monitor Light,3,honestly decent enough for occasional use nothing to complain about,neutral
+1210,Cable Organiser,5,after using it exactly as described,positive
+1211,USB Hub,4,overall exactly as described,neutral
+1212,Mouse Pad,5,update after 3 months fast delivery and well packaged,positive
+1213,Laptop Stand,5,my colleague recommended this very happy with this purchase shipping was quick,positive
+1214,Mouse Pad,3,honestly nothing special but works fine,neutral
+1215,Mechanical Keyboard,5,honestly exceeded my expectations,positive
+1216,USB Hub,4,in my opinion perfect product highly satisfied,positive
+1217,Webcam,3,to be fair delivery slow but product acceptable it is what it is,neutral
+1218,Monitor Light,1,after using it terrible customer service,negative
+1219,USB Hub,3,honestly looks different from photo gets the job done,neutral
+1220,Webcam,3,to be fair it does the job nothing more nothing to complain about,neutral
+1221,USB Hub,1,bought this for my home office stopped working after two weeks,negative
+1222,USB Hub,3,honestly average quality for price nothing to complain about,neutral
+1223,Webcam,2,my colleague recommended this returned immediately for refund will contact seller,negative
+1224,Cable Organiser,4,just arrived outstanding performance great design,positive
+1225,Cable Organiser,3,honestly it does the job nothing more,neutral
+1226,Laptop Stand,5,received it yesterday fast delivery and well packaged,positive
+1227,Mechanical Keyboard,1,my colleague recommended this stopped working after two weeks,negative
+1228,Webcam,5,just arrived exceeded my expectations packaging was fine,positive
+1229,USB Hub,1,in my opinion broke on first use,negative
+1230,USB Hub,5,honestly solid construction,positive
+1231,Mechanical Keyboard,1,in my opinion never buying again,negative
+1232,Webcam,5,received it yesterday outstanding performance great design,positive
+1233,Cable Organiser,3,update after 3 months it does the job nothing more,neutral
+1234,Cable Organiser,2,honestly battery life is terrible,negative
+1235,Mouse Pad,3,bought this for my home office average quality for price,neutral
+1236,Laptop Stand,2,tbh battery life is terrible do not buy,negative
+1237,Webcam,3,bought this for my home office average quality for price,neutral
+1238,Cable Organiser,1,bought this for my home office never buying again very frustrating,negative
+1239,Cable Organiser,1,overall never buying again very frustrating,negative
+1240,Monitor Light,2,honestly cheaply made and flimsy,negative
+1241,Webcam,5,overall would definitely recommend packaging was fine,neutral
+1242,USB Hub,3,update after 3 months decent enough for occasional use,neutral
+1243,Webcam,5,honestly solid construction shipping was quick,positive
+1244,Cable Organiser,4,in my opinion exceeded my expectations,positive
+1245,Monitor Light,4,bought this for my home office absolutely love this product,positive
+1246,Mouse Pad,3,just arrived looks different from photo,neutral
+1247,Laptop Stand,5,in my opinion exceeded my expectations,positive
+1248,Mechanical Keyboard,3,been using it for a month looks different from photo,neutral
+1249,Laptop Stand,3,in my opinion delivery slow but product acceptable,neutral
+1250,USB Hub,5,just arrived would definitely recommend packaging was fine,positive
+1251,Webcam,3,to be fair mediocre as expected,neutral
+1252,Mouse Pad,2,tbh stopped working after two weeks,negative
+1253,Wireless Headphones,4,after using it would definitely recommend,positive
+1254,Mouse Pad,2,received it yesterday not worth the price,negative
+1255,Monitor Light,3,just arrived nothing special but works fine,neutral
+1256,USB Hub,1,in my opinion poor quality control defective,negative
+1257,Wireless Headphones,4,bought this for my home office would definitely recommend,positive
+1258,Cable Organiser,3,been using it for a month average quality for price,neutral
+1259,Wireless Headphones,3,honestly nothing special but works fine it is what it is,neutral
+1260,Mouse Pad,4,bought this for my home office solid construction,positive
+1261,Mouse Pad,1,after using it returned immediately for refund,positive
+1262,Mouse Pad,5,after using it great build quality,positive
+1263,Cable Organiser,3,to be fair meets basic requirements,neutral
+1264,Wireless Headphones,5,bought this for my home office solid construction,positive
+1265,Mouse Pad,5,after using it absolutely love this product,positive
+1266,Mechanical Keyboard,1,update after 3 months worst product I have bought do not buy,negative
+1267,Cable Organiser,4,in my opinion best purchase this year,positive
+1268,Cable Organiser,1,just arrived does not match description,negative
+1269,Mouse Pad,5,received it yesterday best purchase this year,positive
+1270,USB Hub,5,been using it for a month perfect product highly satisfied,positive
+1271,Webcam,3,after using it meets basic requirements,neutral
+1272,Mouse Pad,1,honestly arrived damaged,positive
+1273,Cable Organiser,4,overall great build quality worth every penny,positive
+1274,Laptop Stand,1,bought this for my home office very disappointed with the quality will contact seller,negative
+1275,Monitor Light,5,honestly works perfectly out of the box,neutral
+1276,Monitor Light,5,in my opinion amazing quality fast shipping shipping was quick,positive
+1277,Webcam,3,update after 3 months delivery slow but product acceptable gets the job done,neutral
+1278,Mouse Pad,4,my colleague recommended this fast delivery and well packaged,neutral
+1279,Webcam,2,honestly broke on first use will contact seller,negative
+1280,Wireless Headphones,5,received it yesterday great build quality,positive
+1281,Cable Organiser,5,to be fair exceeded my expectations,positive
+1282,Monitor Light,5,after using it superb quality no complaints,neutral
+1283,Laptop Stand,5,to be fair fast delivery and well packaged shipping was quick,positive
+1284,Webcam,1,tbh worst product I have bought do not buy,negative
+1285,Mechanical Keyboard,3,in my opinion mediocre as expected,neutral
+1286,Monitor Light,3,to be fair it does the job nothing more nothing to complain about,neutral
+1287,Monitor Light,5,after using it solid construction,positive
+1288,USB Hub,5,my colleague recommended this amazing quality fast shipping shipping was quick,positive
+1289,Monitor Light,5,after using it works perfectly out of the box,positive
+1290,Monitor Light,1,tbh complete waste of money will contact seller,negative
+1291,Webcam,4,been using it for a month absolutely love this product shipping was quick,positive
+1292,Webcam,2,update after 3 months complete waste of money,negative
+1293,Monitor Light,4,bought this for my home office solid construction,positive
+1294,Laptop Stand,1,overall battery life is terrible,negative
+1295,Mechanical Keyboard,4,honestly exactly as described packaging was fine,positive
+1296,Webcam,2,to be fair packaging terrible product scratched very frustrating,positive
+1297,Webcam,4,to be fair perfect product highly satisfied,positive
+1298,Monitor Light,3,just arrived mediocre as expected,neutral
+1299,Wireless Headphones,5,overall absolutely love this product worth every penny,positive
+1300,Mouse Pad,5,my colleague recommended this outstanding performance great design,positive
+1301,Mechanical Keyboard,2,in my opinion returned immediately for refund,negative
+1302,Wireless Headphones,4,in my opinion great build quality worth every penny,positive
+1303,Wireless Headphones,1,update after 3 months packaging terrible product scratched do not buy,positive
+1304,Laptop Stand,1,bought this for my home office cheaply made and flimsy,negative
+1305,Wireless Headphones,2,honestly terrible customer service,negative
+1306,Webcam,1,received it yesterday stopped working after two weeks,negative
+1307,Wireless Headphones,3,overall decent enough for occasional use,negative
+1308,Mechanical Keyboard,5,in my opinion works perfectly out of the box,positive
+1309,USB Hub,5,in my opinion superb quality no complaints,positive
+1310,Wireless Headphones,3,received it yesterday looks different from photo,neutral
+1311,Cable Organiser,3,received it yesterday looks different from photo,neutral
+1312,USB Hub,3,tbh decent enough for occasional use,neutral
+1313,Wireless Headphones,3,received it yesterday looks different from photo it is what it is,neutral
+1314,Mouse Pad,1,tbh battery life is terrible,negative
+1315,Cable Organiser,4,in my opinion solid construction packaging was fine,positive
+1316,Monitor Light,4,tbh solid construction,positive
+1317,Mechanical Keyboard,4,after using it outstanding performance great design,positive
+1318,Monitor Light,5,update after 3 months would definitely recommend shipping was quick,neutral
+1319,Laptop Stand,4,my colleague recommended this best purchase this year,positive
+1320,Mouse Pad,2,tbh cheaply made and flimsy,negative
+1321,Laptop Stand,5,to be fair excellent value for money,positive
+1322,Cable Organiser,4,been using it for a month perfect product highly satisfied,positive
+1323,Mechanical Keyboard,3,honestly meets basic requirements,neutral
+1324,Wireless Headphones,5,been using it for a month very happy with this purchase,neutral
+1325,USB Hub,3,update after 3 months meets basic requirements,neutral
+1326,USB Hub,3,after using it average quality for price,neutral
+1327,Wireless Headphones,3,been using it for a month mediocre as expected,neutral
+1328,Webcam,4,my colleague recommended this very happy with this purchase packaging was fine,neutral
+1329,Mouse Pad,5,my colleague recommended this would definitely recommend,positive
+1330,Wireless Headphones,5,just arrived exactly as described,positive
+1331,Mechanical Keyboard,5,honestly works perfectly out of the box,positive
+1332,Cable Organiser,1,my colleague recommended this terrible customer service,negative
+1333,Mouse Pad,3,in my opinion it does the job nothing more,neutral
+1334,Cable Organiser,5,to be fair great build quality,positive
+1335,Monitor Light,3,in my opinion decent enough for occasional use it is what it is,neutral
+1336,Cable Organiser,1,received it yesterday arrived damaged,negative
+1337,Wireless Headphones,3,honestly looks different from photo,neutral
+1338,USB Hub,1,honestly very disappointed with the quality,negative
+1339,USB Hub,4,in my opinion perfect product highly satisfied,positive
+1340,Cable Organiser,4,in my opinion superb quality no complaints,positive
+1341,Mouse Pad,2,bought this for my home office poor quality control defective very frustrating,negative
+1342,Wireless Headphones,3,after using it it does the job nothing more,neutral
+1343,Monitor Light,3,after using it looks different from photo,neutral
+1344,Mechanical Keyboard,5,tbh amazing quality fast shipping,positive
+1345,Wireless Headphones,3,overall mediocre as expected,neutral
+1346,Mechanical Keyboard,5,in my opinion amazing quality fast shipping worth every penny,positive
+1347,Mouse Pad,5,in my opinion best purchase this year,positive
+1348,Wireless Headphones,3,received it yesterday decent enough for occasional use,neutral
+1349,Monitor Light,1,received it yesterday returned immediately for refund do not buy,negative
+1350,Cable Organiser,5,in my opinion perfect product highly satisfied,positive
+1351,USB Hub,3,just arrived delivery slow but product acceptable,negative
+1352,Mechanical Keyboard,3,tbh average quality for price it is what it is,neutral
+1353,Mouse Pad,5,update after 3 months outstanding performance great design,positive
+1354,Mouse Pad,1,honestly poor quality control defective,negative
+1355,USB Hub,1,overall very disappointed with the quality do not buy,negative
+1356,Mechanical Keyboard,5,just arrived amazing quality fast shipping,positive
+1357,Monitor Light,5,to be fair absolutely love this product,positive
+1358,Mouse Pad,3,after using it meets basic requirements,neutral
+1359,Mouse Pad,5,received it yesterday exceeded my expectations worth every penny,positive
+1360,Wireless Headphones,5,overall works perfectly out of the box packaging was fine,positive
+1361,Monitor Light,4,my colleague recommended this very happy with this purchase,positive
+1362,Monitor Light,4,overall would definitely recommend packaging was fine,positive
+1363,Mechanical Keyboard,1,overall broke on first use,negative
+1364,Laptop Stand,2,after using it worst product I have bought very frustrating,positive
+1365,Mechanical Keyboard,3,been using it for a month mediocre as expected,neutral
+1366,Mechanical Keyboard,5,update after 3 months very happy with this purchase,positive
+1367,Wireless Headphones,3,in my opinion it does the job nothing more,neutral
+1368,Monitor Light,2,received it yesterday terrible customer service,negative
+1369,Laptop Stand,3,my colleague recommended this looks different from photo gets the job done,neutral
+1370,USB Hub,5,tbh works perfectly out of the box,positive
+1371,Mouse Pad,2,honestly broke on first use,negative
+1372,Webcam,5,tbh would definitely recommend packaging was fine,positive
+1373,Wireless Headphones,4,tbh perfect product highly satisfied,positive
+1374,Wireless Headphones,3,just arrived looks different from photo it is what it is,neutral
+1375,Wireless Headphones,5,bought this for my home office amazing quality fast shipping,positive
+1376,Monitor Light,5,been using it for a month very happy with this purchase,neutral
+1377,USB Hub,3,received it yesterday average quality for price,neutral
+1378,Mouse Pad,5,to be fair solid construction,positive
+1379,Wireless Headphones,5,overall very happy with this purchase,positive
+1380,Laptop Stand,1,to be fair complete waste of money,negative
+1381,Mechanical Keyboard,5,after using it amazing quality fast shipping,positive
+1382,USB Hub,5,to be fair works perfectly out of the box packaging was fine,neutral
+1383,USB Hub,2,received it yesterday packaging terrible product scratched do not buy,negative
+1384,Monitor Light,5,overall great build quality shipping was quick,positive
+1385,Webcam,4,my colleague recommended this great build quality worth every penny,positive
+1386,Monitor Light,4,just arrived absolutely love this product shipping was quick,positive
+1387,Mechanical Keyboard,1,been using it for a month cheaply made and flimsy,negative
+1388,Wireless Headphones,1,after using it poor quality control defective,negative
+1389,Wireless Headphones,4,bought this for my home office outstanding performance great design,positive
+1390,Mechanical Keyboard,4,received it yesterday absolutely love this product worth every penny,positive
+1391,Monitor Light,4,update after 3 months would definitely recommend,neutral
+1392,Laptop Stand,2,update after 3 months complete waste of money will contact seller,negative
+1393,Wireless Headphones,5,my colleague recommended this exceeded my expectations packaging was fine,positive
+1394,Webcam,3,overall mediocre as expected,neutral
+1395,Mouse Pad,4,to be fair amazing quality fast shipping,positive
+1396,Webcam,4,in my opinion great build quality,positive
+1397,Cable Organiser,1,honestly worst product I have bought,positive
+1398,Monitor Light,5,received it yesterday best purchase this year,positive
+1399,Wireless Headphones,2,tbh never buying again do not buy,negative
+1400,USB Hub,1,been using it for a month worst product I have bought,positive
+1401,Mechanical Keyboard,3,update after 3 months delivery slow but product acceptable,neutral
+1402,Mechanical Keyboard,4,received it yesterday superb quality no complaints,positive
+1403,Wireless Headphones,1,bought this for my home office broke on first use do not buy,negative
+1404,Mechanical Keyboard,4,tbh best purchase this year,positive
+1405,Laptop Stand,1,update after 3 months stopped working after two weeks do not buy,negative
+1406,Mouse Pad,5,just arrived exactly as described worth every penny,positive
+1407,Laptop Stand,3,to be fair delivery slow but product acceptable,neutral
+1408,USB Hub,5,update after 3 months solid construction,positive
+1409,Monitor Light,2,honestly arrived damaged,negative
+1410,Mechanical Keyboard,4,bought this for my home office exactly as described,neutral
+1411,USB Hub,5,just arrived great build quality,positive
+1412,Monitor Light,4,overall solid construction,positive
+1413,Mouse Pad,1,in my opinion poor quality control defective,positive
+1414,Mouse Pad,2,update after 3 months packaging terrible product scratched,negative
+1415,USB Hub,3,overall delivery slow but product acceptable,neutral
+1416,USB Hub,4,to be fair absolutely love this product,positive
+1417,Mouse Pad,5,just arrived outstanding performance great design,positive
+1418,Laptop Stand,5,my colleague recommended this works perfectly out of the box,positive
+1419,USB Hub,4,after using it absolutely love this product worth every penny,positive
+1420,Monitor Light,2,bought this for my home office battery life is terrible,negative
+1421,Laptop Stand,5,overall would definitely recommend,neutral
+1422,Mouse Pad,5,received it yesterday excellent value for money,positive
+1423,Mouse Pad,5,overall outstanding performance great design,positive
+1424,Mechanical Keyboard,4,after using it best purchase this year,positive
+1425,Mechanical Keyboard,3,tbh looks different from photo,neutral
+1426,Mechanical Keyboard,4,after using it very happy with this purchase worth every penny,positive
+1427,Monitor Light,3,update after 3 months meets basic requirements it is what it is,neutral
+1428,Mouse Pad,3,just arrived decent enough for occasional use,neutral
+1429,Laptop Stand,1,after using it battery life is terrible,negative
+1430,Monitor Light,1,update after 3 months terrible customer service very frustrating,negative
+1431,Monitor Light,3,tbh looks different from photo,neutral
+1432,Webcam,5,overall fast delivery and well packaged shipping was quick,positive
+1433,USB Hub,5,been using it for a month outstanding performance great design packaging was fine,neutral
+1434,Monitor Light,3,after using it decent enough for occasional use,neutral
+1435,Wireless Headphones,5,after using it exceeded my expectations worth every penny,positive
+1436,Webcam,5,my colleague recommended this exactly as described,positive
+1437,Mouse Pad,5,been using it for a month absolutely love this product,positive
+1438,Webcam,3,after using it mediocre as expected,neutral
+1439,USB Hub,3,bought this for my home office mediocre as expected,neutral
+1440,Wireless Headphones,3,honestly decent enough for occasional use,neutral
+1441,Monitor Light,4,been using it for a month fast delivery and well packaged,positive
+1442,Monitor Light,5,after using it exactly as described packaging was fine,neutral
+1443,USB Hub,2,just arrived cheaply made and flimsy very frustrating,negative
+1444,Laptop Stand,3,bought this for my home office looks different from photo it is what it is,neutral
+1445,USB Hub,5,just arrived best purchase this year,neutral
+1446,Webcam,4,been using it for a month exceeded my expectations worth every penny,positive
+1447,Monitor Light,5,update after 3 months works perfectly out of the box packaging was fine,positive
+1448,Laptop Stand,3,tbh looks different from photo,neutral
+1449,Webcam,1,bought this for my home office broke on first use,negative
+1450,Mouse Pad,5,in my opinion absolutely love this product packaging was fine,positive
+1451,Mouse Pad,4,received it yesterday exceeded my expectations,positive
+1452,Wireless Headphones,4,just arrived fast delivery and well packaged worth every penny,positive
+1453,Mechanical Keyboard,4,after using it best purchase this year packaging was fine,positive
+1454,Mechanical Keyboard,1,just arrived terrible customer service,negative
+1455,USB Hub,2,overall cheaply made and flimsy,negative
+1456,Cable Organiser,5,update after 3 months amazing quality fast shipping,positive
+1457,Mouse Pad,5,been using it for a month absolutely love this product,positive
+1458,Mechanical Keyboard,5,received it yesterday works perfectly out of the box,positive
+1459,Mechanical Keyboard,5,tbh great build quality,positive
+1460,Mouse Pad,1,to be fair packaging terrible product scratched,negative
+1461,USB Hub,1,update after 3 months terrible customer service,negative
+1462,Laptop Stand,5,honestly great build quality packaging was fine,positive
+1463,Mouse Pad,3,been using it for a month meets basic requirements,neutral
+1464,Mouse Pad,1,just arrived stopped working after two weeks,negative
+1465,Laptop Stand,1,in my opinion complete waste of money will contact seller,positive
+1466,Wireless Headphones,5,received it yesterday best purchase this year,positive
+1467,Mouse Pad,5,update after 3 months perfect product highly satisfied,positive
+1468,Wireless Headphones,1,honestly does not match description,negative
+1469,Laptop Stand,1,to be fair returned immediately for refund,negative
+1470,Webcam,5,after using it solid construction,neutral
+1471,Mechanical Keyboard,1,just arrived broke on first use,negative
+1472,Cable Organiser,2,been using it for a month returned immediately for refund will contact seller,negative
+1473,Wireless Headphones,2,to be fair terrible customer service,negative
+1474,Webcam,3,my colleague recommended this meets basic requirements it is what it is,neutral
+1475,Wireless Headphones,5,overall exceeded my expectations,positive
+1476,Webcam,5,overall best purchase this year worth every penny,positive
+1477,Laptop Stand,5,been using it for a month absolutely love this product,positive
+1478,Wireless Headphones,5,tbh perfect product highly satisfied,positive
+1479,Wireless Headphones,1,after using it poor quality control defective,negative
+1480,Laptop Stand,4,been using it for a month great build quality packaging was fine,positive
+1481,Mechanical Keyboard,5,in my opinion outstanding performance great design worth every penny,positive
+1482,Cable Organiser,4,received it yesterday excellent value for money packaging was fine,positive
+1483,Monitor Light,5,update after 3 months best purchase this year,positive
+1484,USB Hub,4,my colleague recommended this very happy with this purchase,positive
+1485,Webcam,1,my colleague recommended this cheaply made and flimsy,negative
+1486,Mechanical Keyboard,5,update after 3 months exceeded my expectations,neutral
+1487,Laptop Stand,1,to be fair not worth the price,negative
+1488,Wireless Headphones,4,received it yesterday outstanding performance great design,positive
+1489,USB Hub,5,been using it for a month solid construction,positive
+1490,Mouse Pad,4,update after 3 months great build quality worth every penny,positive
+1491,Mouse Pad,1,overall does not match description,negative
+1492,Mouse Pad,5,bought this for my home office superb quality no complaints shipping was quick,positive
+1493,Monitor Light,2,been using it for a month not worth the price do not buy,negative
+1494,USB Hub,3,my colleague recommended this mediocre as expected,neutral
+1495,USB Hub,5,honestly outstanding performance great design,positive
+1496,Wireless Headphones,5,tbh outstanding performance great design,positive
+1497,Monitor Light,1,overall stopped working after two weeks,positive
+1498,Wireless Headphones,2,been using it for a month packaging terrible product scratched,negative
+1499,Wireless Headphones,4,to be fair best purchase this year worth every penny,positive
+1500,Mouse Pad,4,my colleague recommended this fast delivery and well packaged,positive
+1501,Cable Organiser,4,my colleague recommended this works perfectly out of the box,positive
+1502,USB Hub,1,overall does not match description,negative
+1503,Wireless Headphones,1,after using it worst product I have bought,negative
+1504,Monitor Light,5,tbh would definitely recommend worth every penny,positive
+1505,Cable Organiser,5,update after 3 months would definitely recommend,neutral
+1506,Cable Organiser,5,been using it for a month works perfectly out of the box,positive
+1507,Mechanical Keyboard,4,tbh outstanding performance great design shipping was quick,positive
+1508,Laptop Stand,5,bought this for my home office absolutely love this product,positive
+1509,Wireless Headphones,5,my colleague recommended this fast delivery and well packaged packaging was fine,positive
+1510,Mouse Pad,2,just arrived not worth the price,negative
+1511,Cable Organiser,1,update after 3 months terrible customer service,negative
+1512,USB Hub,2,been using it for a month returned immediately for refund,negative
+1513,Monitor Light,5,after using it perfect product highly satisfied,positive
+1514,Mechanical Keyboard,1,my colleague recommended this battery life is terrible,negative
+1515,Webcam,2,honestly not worth the price will contact seller,negative
+1516,USB Hub,3,bought this for my home office delivery slow but product acceptable,neutral
+1517,Monitor Light,5,to be fair perfect product highly satisfied shipping was quick,positive
+1518,Monitor Light,4,in my opinion exceeded my expectations packaging was fine,positive
+1519,Mechanical Keyboard,1,my colleague recommended this stopped working after two weeks will contact seller,negative
+1520,Webcam,5,overall exceeded my expectations,positive
+1521,Monitor Light,1,to be fair arrived damaged,negative
+1522,Cable Organiser,5,overall would definitely recommend,positive
+1523,Monitor Light,1,overall terrible customer service,negative
+1524,Cable Organiser,4,been using it for a month outstanding performance great design,positive
+1525,Webcam,1,to be fair complete waste of money do not buy,negative
+1526,Monitor Light,4,my colleague recommended this exceeded my expectations,positive
+1527,Cable Organiser,3,tbh mediocre as expected it is what it is,neutral
+1528,Wireless Headphones,3,after using it meets basic requirements,neutral
+1529,Mechanical Keyboard,4,just arrived exactly as described,positive
+1530,Webcam,1,tbh complete waste of money,negative
+1531,Monitor Light,3,received it yesterday it does the job nothing more,neutral
+1532,Cable Organiser,5,in my opinion fast delivery and well packaged,positive
+1533,Mouse Pad,2,in my opinion does not match description do not buy,negative
+1534,Cable Organiser,3,bought this for my home office nothing special but works fine,neutral
+1535,Monitor Light,5,received it yesterday fast delivery and well packaged,neutral
+1536,Mouse Pad,1,to be fair returned immediately for refund,negative
+1537,Monitor Light,5,to be fair excellent value for money,positive
+1538,Wireless Headphones,3,to be fair decent enough for occasional use it is what it is,neutral
+1539,Mouse Pad,5,in my opinion great build quality,positive
+1540,Cable Organiser,5,update after 3 months superb quality no complaints,positive
+1541,Webcam,3,my colleague recommended this mediocre as expected gets the job done,neutral
+1542,Mechanical Keyboard,5,in my opinion very happy with this purchase,positive
+1543,Wireless Headphones,4,in my opinion superb quality no complaints packaging was fine,positive
+1544,Wireless Headphones,5,received it yesterday great build quality shipping was quick,positive
+1545,Webcam,1,received it yesterday stopped working after two weeks,negative
+1546,Mouse Pad,5,to be fair perfect product highly satisfied worth every penny,neutral
+1547,Laptop Stand,4,honestly exceeded my expectations,positive
+1548,Laptop Stand,5,received it yesterday outstanding performance great design worth every penny,neutral
+1549,USB Hub,3,tbh it does the job nothing more,neutral
+1550,Webcam,5,tbh excellent value for money,positive
+1551,Mouse Pad,5,just arrived excellent value for money,positive
+1552,Cable Organiser,3,update after 3 months looks different from photo,neutral
+1553,USB Hub,5,tbh best purchase this year,positive
+1554,Wireless Headphones,1,received it yesterday does not match description very frustrating,negative
+1555,Webcam,3,tbh looks different from photo,negative
+1556,Mouse Pad,1,in my opinion worst product I have bought,negative
+1557,Mechanical Keyboard,5,after using it perfect product highly satisfied,positive
+1558,Webcam,4,update after 3 months exactly as described,positive
+1559,Mechanical Keyboard,2,in my opinion does not match description,negative
+1560,Mouse Pad,5,just arrived excellent value for money,positive
+1561,Laptop Stand,5,bought this for my home office solid construction,positive
+1562,Monitor Light,5,tbh excellent value for money,positive
+1563,Mouse Pad,5,my colleague recommended this perfect product highly satisfied worth every penny,positive
+1564,Webcam,4,my colleague recommended this solid construction,positive
+1565,Cable Organiser,1,to be fair battery life is terrible,negative
+1566,Monitor Light,3,received it yesterday mediocre as expected,neutral
+1567,Laptop Stand,5,after using it best purchase this year,positive
+1568,Mechanical Keyboard,5,honestly perfect product highly satisfied,positive
+1569,USB Hub,3,bought this for my home office mediocre as expected,neutral
+1570,Cable Organiser,3,been using it for a month it does the job nothing more nothing to complain about,neutral
+1571,USB Hub,1,just arrived never buying again very frustrating,negative
+1572,Cable Organiser,2,after using it arrived damaged do not buy,positive
+1573,USB Hub,3,just arrived mediocre as expected it is what it is,neutral
+1574,USB Hub,1,after using it very disappointed with the quality,negative
+1575,Webcam,3,just arrived delivery slow but product acceptable it is what it is,neutral
+1576,Mechanical Keyboard,1,just arrived returned immediately for refund,negative
+1577,Webcam,3,overall it does the job nothing more,negative
+1578,Mechanical Keyboard,3,bought this for my home office it does the job nothing more,neutral
+1579,Laptop Stand,5,honestly amazing quality fast shipping shipping was quick,positive
+1580,Mechanical Keyboard,3,bought this for my home office delivery slow but product acceptable,neutral
+1581,USB Hub,5,just arrived superb quality no complaints packaging was fine,positive
+1582,Monitor Light,3,just arrived looks different from photo it is what it is,neutral
+1583,Mouse Pad,4,after using it exactly as described,positive
+1584,Cable Organiser,1,to be fair arrived damaged will contact seller,negative
+1585,Webcam,5,honestly absolutely love this product,positive
+1586,Mouse Pad,2,bought this for my home office arrived damaged,negative
+1587,Mechanical Keyboard,3,honestly nothing special but works fine,neutral
+1588,Mechanical Keyboard,5,to be fair superb quality no complaints,positive
+1589,Webcam,5,to be fair exactly as described,positive
+1590,Wireless Headphones,3,in my opinion average quality for price,neutral
+1591,Laptop Stand,5,in my opinion exceeded my expectations shipping was quick,positive
+1592,USB Hub,4,honestly exceeded my expectations,positive
+1593,USB Hub,2,bought this for my home office packaging terrible product scratched do not buy,negative
+1594,Wireless Headphones,5,in my opinion solid construction,positive
+1595,Laptop Stand,2,honestly poor quality control defective,positive
+1596,Webcam,4,in my opinion best purchase this year,positive
+1597,Webcam,5,tbh works perfectly out of the box,positive
+1598,Mouse Pad,1,after using it very disappointed with the quality very frustrating,negative
+1599,Mouse Pad,2,in my opinion broke on first use,negative
+1600,Mouse Pad,5,my colleague recommended this perfect product highly satisfied,positive
+1601,Mechanical Keyboard,1,just arrived stopped working after two weeks do not buy,negative
+1602,USB Hub,3,overall looks different from photo,neutral
+1603,Laptop Stand,5,in my opinion best purchase this year,positive
+1604,Cable Organiser,4,received it yesterday would definitely recommend packaging was fine,positive
+1605,Laptop Stand,5,in my opinion superb quality no complaints,positive
+1606,Laptop Stand,2,bought this for my home office poor quality control defective,negative
+1607,Mechanical Keyboard,5,overall works perfectly out of the box worth every penny,positive
+1608,Monitor Light,1,honestly not worth the price will contact seller,negative
+1609,Webcam,1,my colleague recommended this terrible customer service will contact seller,negative
+1610,Webcam,3,after using it it does the job nothing more,neutral
+1611,Mouse Pad,5,just arrived solid construction,positive
+1612,Cable Organiser,2,tbh packaging terrible product scratched do not buy,negative
+1613,Wireless Headphones,2,honestly poor quality control defective will contact seller,negative
+1614,Laptop Stand,5,in my opinion solid construction,positive
+1615,USB Hub,5,my colleague recommended this outstanding performance great design packaging was fine,positive
+1616,Monitor Light,5,bought this for my home office fast delivery and well packaged,positive
+1617,Monitor Light,3,to be fair meets basic requirements,neutral
+1618,Cable Organiser,4,bought this for my home office works perfectly out of the box packaging was fine,positive
+1619,Mechanical Keyboard,4,after using it solid construction,positive
+1620,Webcam,1,to be fair arrived damaged very frustrating,negative
+1621,Laptop Stand,4,been using it for a month absolutely love this product,positive
+1622,Mouse Pad,5,received it yesterday amazing quality fast shipping worth every penny,positive
+1623,Mouse Pad,5,been using it for a month exactly as described shipping was quick,positive
+1624,Monitor Light,5,been using it for a month amazing quality fast shipping shipping was quick,positive
+1625,Laptop Stand,1,just arrived returned immediately for refund,negative
+1626,Mouse Pad,2,been using it for a month does not match description,negative
+1627,Cable Organiser,3,honestly delivery slow but product acceptable,neutral
+1628,Cable Organiser,5,update after 3 months great build quality packaging was fine,positive
+1629,Monitor Light,5,been using it for a month outstanding performance great design,positive
+1630,Mechanical Keyboard,3,in my opinion it does the job nothing more nothing to complain about,neutral
+1631,Cable Organiser,2,after using it terrible customer service,negative
+1632,Laptop Stand,4,my colleague recommended this excellent value for money,positive
+1633,Mouse Pad,3,my colleague recommended this nothing special but works fine nothing to complain about,neutral
+1634,Laptop Stand,4,to be fair amazing quality fast shipping shipping was quick,positive
+1635,Mechanical Keyboard,5,to be fair outstanding performance great design,positive
+1636,Mechanical Keyboard,1,to be fair not worth the price very frustrating,negative
+1637,USB Hub,4,tbh exceeded my expectations packaging was fine,positive
+1638,Mouse Pad,5,after using it outstanding performance great design shipping was quick,positive
+1639,Cable Organiser,2,just arrived poor quality control defective,negative
+1640,Wireless Headphones,5,after using it great build quality,positive
+1641,Monitor Light,3,to be fair delivery slow but product acceptable nothing to complain about,neutral
+1642,Monitor Light,3,to be fair average quality for price,neutral
+1643,Webcam,2,been using it for a month worst product I have bought,negative
+1644,Webcam,3,tbh mediocre as expected,neutral
+1645,Laptop Stand,5,after using it great build quality,positive
+1646,Mechanical Keyboard,1,tbh poor quality control defective very frustrating,negative
+1647,Monitor Light,3,to be fair average quality for price,neutral
+1648,Monitor Light,3,just arrived average quality for price it is what it is,negative
+1649,Cable Organiser,1,honestly never buying again,negative
+1650,Webcam,2,bought this for my home office packaging terrible product scratched do not buy,negative
+1651,Mouse Pad,3,honestly it does the job nothing more it is what it is,neutral
+1652,Webcam,3,been using it for a month mediocre as expected,neutral
+1653,Wireless Headphones,4,after using it perfect product highly satisfied,positive
+1654,Mechanical Keyboard,5,honestly exceeded my expectations,positive
+1655,Wireless Headphones,2,my colleague recommended this worst product I have bought,negative
+1656,Monitor Light,4,in my opinion works perfectly out of the box,positive
+1657,Webcam,1,tbh terrible customer service,negative
+1658,Cable Organiser,1,update after 3 months arrived damaged,negative
+1659,USB Hub,4,to be fair perfect product highly satisfied,positive
+1660,Mechanical Keyboard,5,just arrived solid construction,positive
+1661,USB Hub,5,in my opinion absolutely love this product,positive
+1662,Laptop Stand,5,honestly excellent value for money,positive
+1663,Cable Organiser,4,just arrived works perfectly out of the box worth every penny,positive
+1664,Mechanical Keyboard,3,received it yesterday average quality for price,neutral
+1665,Monitor Light,1,tbh does not match description,negative
+1666,Webcam,2,to be fair returned immediately for refund do not buy,negative
+1667,Webcam,5,honestly perfect product highly satisfied worth every penny,positive
+1668,Monitor Light,1,my colleague recommended this not worth the price do not buy,negative
+1669,Laptop Stand,1,overall poor quality control defective,negative
+1670,Mouse Pad,4,been using it for a month solid construction,positive
+1671,Mechanical Keyboard,3,overall average quality for price,neutral
+1672,Webcam,4,bought this for my home office works perfectly out of the box,positive
+1673,USB Hub,5,after using it solid construction,positive
+1674,Webcam,3,to be fair delivery slow but product acceptable,neutral
+1675,Mechanical Keyboard,3,received it yesterday mediocre as expected nothing to complain about,neutral
+1676,Webcam,1,after using it not worth the price,negative
+1677,Webcam,4,received it yesterday exceeded my expectations,positive
+1678,Monitor Light,2,received it yesterday stopped working after two weeks very frustrating,negative
+1679,Cable Organiser,5,honestly perfect product highly satisfied,positive
+1680,Mechanical Keyboard,5,after using it would definitely recommend,positive
+1681,Mouse Pad,5,bought this for my home office excellent value for money worth every penny,neutral
+1682,Monitor Light,5,after using it would definitely recommend,positive
+1683,Laptop Stand,5,overall exceeded my expectations,neutral
+1684,Webcam,2,tbh does not match description,negative
+1685,Monitor Light,1,been using it for a month stopped working after two weeks very frustrating,negative
+1686,Webcam,5,been using it for a month very happy with this purchase,positive
+1687,Monitor Light,5,overall great build quality,neutral
+1688,Webcam,3,tbh decent enough for occasional use,neutral
+1689,Webcam,3,overall mediocre as expected,neutral
+1690,Cable Organiser,5,after using it works perfectly out of the box,positive
+1691,Wireless Headphones,3,been using it for a month meets basic requirements nothing to complain about,neutral
+1692,Wireless Headphones,5,bought this for my home office superb quality no complaints shipping was quick,positive
+1693,Mouse Pad,5,received it yesterday exactly as described,positive
+1694,USB Hub,3,honestly average quality for price,neutral
+1695,Mechanical Keyboard,2,after using it very disappointed with the quality,negative
+1696,Mechanical Keyboard,3,honestly looks different from photo,neutral
+1697,Wireless Headphones,3,tbh decent enough for occasional use it is what it is,neutral
+1698,Mouse Pad,3,honestly mediocre as expected it is what it is,neutral
+1699,Webcam,5,overall would definitely recommend,positive
+1700,USB Hub,5,to be fair absolutely love this product,positive
+1701,Cable Organiser,2,to be fair very disappointed with the quality do not buy,negative
+1702,Mouse Pad,4,received it yesterday would definitely recommend,positive
+1703,Cable Organiser,4,just arrived excellent value for money,positive
+1704,Monitor Light,1,been using it for a month packaging terrible product scratched,positive
+1705,Wireless Headphones,2,just arrived returned immediately for refund,positive
+1706,Webcam,2,bought this for my home office stopped working after two weeks,negative
+1707,Cable Organiser,1,to be fair battery life is terrible,negative
+1708,Mechanical Keyboard,5,honestly would definitely recommend,positive
+1709,Monitor Light,3,bought this for my home office nothing special but works fine it is what it is,neutral
+1710,USB Hub,1,tbh complete waste of money,negative
+1711,Monitor Light,4,after using it solid construction,positive
+1712,Mouse Pad,5,in my opinion fast delivery and well packaged,positive
+1713,USB Hub,4,just arrived outstanding performance great design,positive
+1714,Wireless Headphones,4,been using it for a month outstanding performance great design,positive
+1715,Mouse Pad,5,update after 3 months superb quality no complaints,positive
+1716,Cable Organiser,1,in my opinion poor quality control defective,negative
+1717,Cable Organiser,4,after using it amazing quality fast shipping packaging was fine,positive
+1718,Wireless Headphones,5,tbh fast delivery and well packaged,positive
+1719,Wireless Headphones,1,to be fair cheaply made and flimsy do not buy,negative
+1720,Mouse Pad,5,honestly perfect product highly satisfied,positive
+1721,Laptop Stand,5,tbh works perfectly out of the box,positive
+1722,Webcam,3,after using it meets basic requirements,neutral
+1723,Mechanical Keyboard,5,after using it outstanding performance great design,positive
+1724,USB Hub,5,honestly outstanding performance great design,positive
+1725,Monitor Light,5,been using it for a month works perfectly out of the box,neutral
+1726,Webcam,3,been using it for a month delivery slow but product acceptable,neutral
+1727,Wireless Headphones,1,update after 3 months worst product I have bought,negative
+1728,Wireless Headphones,1,overall complete waste of money,negative
+1729,Webcam,1,update after 3 months returned immediately for refund,negative
+1730,Mouse Pad,1,bought this for my home office very disappointed with the quality very frustrating,negative
+1731,Mouse Pad,5,in my opinion works perfectly out of the box,positive
+1732,Mouse Pad,5,update after 3 months excellent value for money,positive
+1733,Monitor Light,3,my colleague recommended this mediocre as expected,neutral
+1734,USB Hub,4,honestly fast delivery and well packaged,neutral
+1735,Cable Organiser,1,in my opinion complete waste of money,negative
+1736,Webcam,1,received it yesterday not worth the price,negative
+1737,Mechanical Keyboard,5,honestly very happy with this purchase shipping was quick,positive
+1738,Mouse Pad,1,in my opinion terrible customer service,negative
+1739,Mechanical Keyboard,5,honestly outstanding performance great design,positive
+1740,Wireless Headphones,3,honestly decent enough for occasional use,neutral
+1741,Webcam,5,bought this for my home office outstanding performance great design shipping was quick,positive
+1742,Laptop Stand,4,honestly very happy with this purchase worth every penny,neutral
+1743,Monitor Light,5,been using it for a month exactly as described,positive
+1744,USB Hub,5,bought this for my home office superb quality no complaints,positive
+1745,Laptop Stand,4,bought this for my home office would definitely recommend,positive
+1746,Webcam,2,honestly arrived damaged,negative
+1747,Cable Organiser,1,my colleague recommended this poor quality control defective will contact seller,negative
+1748,Laptop Stand,2,in my opinion does not match description,negative
+1749,USB Hub,4,tbh exactly as described shipping was quick,positive
+1750,Monitor Light,5,update after 3 months exactly as described,positive
+1751,Cable Organiser,3,after using it meets basic requirements,neutral
+1752,USB Hub,4,received it yesterday absolutely love this product,positive
+1753,Mouse Pad,4,just arrived works perfectly out of the box,positive
+1754,Mechanical Keyboard,2,just arrived never buying again,negative
+1755,Laptop Stand,5,in my opinion very happy with this purchase packaging was fine,positive
+1756,Wireless Headphones,3,in my opinion decent enough for occasional use,neutral
+1757,Mechanical Keyboard,4,just arrived very happy with this purchase,positive
+1758,Monitor Light,3,in my opinion meets basic requirements nothing to complain about,neutral
+1759,Mouse Pad,5,just arrived perfect product highly satisfied,neutral
+1760,Webcam,1,in my opinion poor quality control defective very frustrating,negative
+1761,Mouse Pad,3,received it yesterday delivery slow but product acceptable,neutral
+1762,Webcam,1,update after 3 months battery life is terrible do not buy,negative
+1763,Mouse Pad,2,update after 3 months worst product I have bought,negative
+1764,Mouse Pad,3,honestly mediocre as expected nothing to complain about,neutral
+1765,Wireless Headphones,3,after using it delivery slow but product acceptable,neutral
+1766,Wireless Headphones,3,my colleague recommended this mediocre as expected gets the job done,neutral
+1767,USB Hub,5,in my opinion absolutely love this product shipping was quick,positive
+1768,Webcam,4,received it yesterday exceeded my expectations shipping was quick,positive
+1769,Monitor Light,5,to be fair works perfectly out of the box,positive
+1770,Cable Organiser,1,to be fair cheaply made and flimsy do not buy,negative
+1771,Monitor Light,4,my colleague recommended this would definitely recommend,positive
+1772,Mechanical Keyboard,4,my colleague recommended this exactly as described,positive
+1773,Laptop Stand,5,honestly best purchase this year,positive
+1774,Mouse Pad,3,update after 3 months looks different from photo gets the job done,neutral
+1775,Mechanical Keyboard,3,just arrived average quality for price,neutral
+1776,Wireless Headphones,3,just arrived looks different from photo,neutral
+1777,Wireless Headphones,5,tbh outstanding performance great design,positive
+1778,USB Hub,4,bought this for my home office best purchase this year,positive
+1779,Wireless Headphones,1,to be fair stopped working after two weeks will contact seller,negative
+1780,Laptop Stand,1,in my opinion worst product I have bought,negative
+1781,USB Hub,3,my colleague recommended this mediocre as expected it is what it is,neutral
+1782,Wireless Headphones,4,update after 3 months excellent value for money,positive
+1783,Mechanical Keyboard,4,been using it for a month amazing quality fast shipping,neutral
+1784,Wireless Headphones,5,bought this for my home office outstanding performance great design,positive
+1785,Mechanical Keyboard,5,tbh solid construction,neutral
+1786,Mechanical Keyboard,5,to be fair works perfectly out of the box,positive
+1787,USB Hub,5,tbh excellent value for money,positive
+1788,Webcam,4,been using it for a month outstanding performance great design,neutral
+1789,USB Hub,5,my colleague recommended this outstanding performance great design packaging was fine,positive
+1790,Cable Organiser,5,just arrived outstanding performance great design packaging was fine,positive
+1791,Webcam,2,overall not worth the price,negative
+1792,USB Hub,5,update after 3 months absolutely love this product,positive
+1793,Webcam,5,my colleague recommended this superb quality no complaints worth every penny,positive
+1794,Laptop Stand,2,been using it for a month does not match description,positive
+1795,USB Hub,5,update after 3 months amazing quality fast shipping,positive
+1796,Wireless Headphones,5,bought this for my home office amazing quality fast shipping,positive
+1797,USB Hub,5,honestly very happy with this purchase shipping was quick,positive
+1798,Monitor Light,4,just arrived exceeded my expectations shipping was quick,positive
+1799,Webcam,4,in my opinion best purchase this year,positive
+1800,Wireless Headphones,1,honestly cheaply made and flimsy,negative
+1801,Monitor Light,5,update after 3 months outstanding performance great design,positive
+1802,Webcam,5,my colleague recommended this would definitely recommend,positive
+1803,Mouse Pad,4,after using it outstanding performance great design worth every penny,positive
+1804,Wireless Headphones,2,to be fair arrived damaged,negative
+1805,USB Hub,4,bought this for my home office amazing quality fast shipping shipping was quick,positive
+1806,USB Hub,3,tbh mediocre as expected,negative
+1807,Mouse Pad,5,honestly best purchase this year,positive
+1808,Wireless Headphones,5,honestly best purchase this year,positive
+1809,USB Hub,2,after using it poor quality control defective will contact seller,negative
+1810,USB Hub,3,in my opinion average quality for price,neutral
+1811,Monitor Light,5,update after 3 months perfect product highly satisfied shipping was quick,positive
+1812,Cable Organiser,3,after using it nothing special but works fine,neutral
+1813,Cable Organiser,1,my colleague recommended this very disappointed with the quality,negative
+1814,Monitor Light,2,bought this for my home office complete waste of money,negative
+1815,Mechanical Keyboard,1,after using it complete waste of money do not buy,positive
+1816,Webcam,2,honestly complete waste of money,negative
+1817,Mechanical Keyboard,4,after using it outstanding performance great design packaging was fine,positive
+1818,USB Hub,5,my colleague recommended this works perfectly out of the box,neutral
+1819,Mechanical Keyboard,5,been using it for a month absolutely love this product packaging was fine,positive
+1820,Cable Organiser,4,in my opinion very happy with this purchase,positive
+1821,Laptop Stand,1,honestly poor quality control defective,negative
+1822,Wireless Headphones,5,my colleague recommended this excellent value for money,positive
+1823,Laptop Stand,1,in my opinion worst product I have bought,negative
+1824,Cable Organiser,3,update after 3 months average quality for price,neutral
+1825,Cable Organiser,5,in my opinion great build quality packaging was fine,neutral
+1826,Mechanical Keyboard,3,received it yesterday nothing special but works fine,neutral
+1827,Monitor Light,4,to be fair exactly as described packaging was fine,positive
+1828,Webcam,3,my colleague recommended this nothing special but works fine gets the job done,neutral
+1829,Cable Organiser,5,tbh would definitely recommend,positive
+1830,Mechanical Keyboard,2,been using it for a month not worth the price,negative
+1831,Monitor Light,2,to be fair battery life is terrible,negative
+1832,Wireless Headphones,3,in my opinion decent enough for occasional use,neutral
+1833,Webcam,2,been using it for a month battery life is terrible will contact seller,negative
+1834,Mouse Pad,5,to be fair perfect product highly satisfied,positive
+1835,Laptop Stand,3,bought this for my home office nothing special but works fine,neutral
+1836,Webcam,4,overall exactly as described,positive
+1837,Mechanical Keyboard,5,tbh exactly as described,neutral
+1838,Monitor Light,4,tbh solid construction,positive
+1839,Laptop Stand,1,update after 3 months terrible customer service,negative
+1840,Webcam,5,after using it excellent value for money,positive
+1841,Mouse Pad,3,to be fair average quality for price,neutral
+1842,Webcam,1,my colleague recommended this broke on first use,negative
+1843,Monitor Light,3,overall average quality for price,neutral
+1844,Webcam,4,after using it absolutely love this product,positive
+1845,Laptop Stand,3,bought this for my home office looks different from photo,negative
+1846,Monitor Light,3,update after 3 months nothing special but works fine,neutral
+1847,USB Hub,4,just arrived would definitely recommend,positive
+1848,Mechanical Keyboard,5,just arrived great build quality,positive
+1849,Laptop Stand,4,been using it for a month outstanding performance great design,positive
+1850,Webcam,2,honestly poor quality control defective,negative
+1851,Mechanical Keyboard,3,to be fair looks different from photo,neutral
+1852,Mouse Pad,5,received it yesterday absolutely love this product,positive
+1853,USB Hub,5,after using it exactly as described,neutral
+1854,Wireless Headphones,5,honestly perfect product highly satisfied,neutral
+1855,Laptop Stand,5,overall great build quality worth every penny,positive
+1856,USB Hub,5,bought this for my home office great build quality packaging was fine,positive
+1857,USB Hub,3,update after 3 months nothing special but works fine,neutral
+1858,Cable Organiser,4,to be fair works perfectly out of the box,positive
+1859,Laptop Stand,1,in my opinion arrived damaged,negative
+1860,Mouse Pad,5,been using it for a month exactly as described,positive
+1861,Webcam,4,overall best purchase this year,positive
+1862,Webcam,1,after using it not worth the price,negative
+1863,Cable Organiser,4,after using it very happy with this purchase,positive
+1864,Cable Organiser,5,received it yesterday best purchase this year packaging was fine,positive
+1865,USB Hub,5,after using it outstanding performance great design,positive
+1866,Mechanical Keyboard,4,received it yesterday perfect product highly satisfied worth every penny,positive
+1867,Mouse Pad,5,to be fair perfect product highly satisfied,neutral
+1868,Webcam,1,my colleague recommended this does not match description will contact seller,negative
+1869,Cable Organiser,2,my colleague recommended this cheaply made and flimsy,negative
+1870,Webcam,5,my colleague recommended this amazing quality fast shipping,positive
+1871,Monitor Light,4,received it yesterday absolutely love this product,positive
+1872,USB Hub,5,just arrived works perfectly out of the box,positive
+1873,Mouse Pad,5,to be fair solid construction worth every penny,positive
+1874,Cable Organiser,2,bought this for my home office worst product I have bought,negative
+1875,Mechanical Keyboard,4,tbh exactly as described packaging was fine,positive
+1876,Laptop Stand,5,tbh great build quality,positive
+1877,Webcam,5,honestly excellent value for money,positive
+1878,Cable Organiser,4,been using it for a month fast delivery and well packaged,neutral
+1879,Mouse Pad,5,in my opinion amazing quality fast shipping,positive
+1880,Mouse Pad,3,overall it does the job nothing more nothing to complain about,neutral
+1881,Mouse Pad,5,overall superb quality no complaints,positive
+1882,Mechanical Keyboard,1,overall broke on first use very frustrating,negative
+1883,Mechanical Keyboard,5,to be fair would definitely recommend,positive
+1884,Cable Organiser,4,to be fair amazing quality fast shipping,positive
+1885,Webcam,5,just arrived absolutely love this product,neutral
+1886,USB Hub,3,received it yesterday nothing special but works fine gets the job done,neutral
+1887,USB Hub,4,received it yesterday fast delivery and well packaged worth every penny,neutral
+1888,Webcam,3,received it yesterday decent enough for occasional use gets the job done,neutral
+1889,Mouse Pad,5,update after 3 months outstanding performance great design,positive
+1890,Cable Organiser,5,to be fair perfect product highly satisfied shipping was quick,positive
+1891,Monitor Light,5,to be fair very happy with this purchase shipping was quick,positive
+1892,Webcam,2,received it yesterday terrible customer service do not buy,positive
+1893,Webcam,4,after using it would definitely recommend,positive
+1894,USB Hub,1,bought this for my home office stopped working after two weeks,negative
+1895,Laptop Stand,3,tbh it does the job nothing more,neutral
+1896,Monitor Light,5,been using it for a month great build quality,positive
+1897,Laptop Stand,3,received it yesterday nothing special but works fine,neutral
+1898,Mechanical Keyboard,3,update after 3 months delivery slow but product acceptable,neutral
+1899,Wireless Headphones,5,honestly outstanding performance great design,positive
+1900,Cable Organiser,5,been using it for a month superb quality no complaints,positive
+1901,Cable Organiser,3,been using it for a month it does the job nothing more nothing to complain about,neutral
+1902,Laptop Stand,1,just arrived poor quality control defective will contact seller,negative
+1903,Cable Organiser,2,overall not worth the price,negative
+1904,Mechanical Keyboard,5,received it yesterday would definitely recommend,positive
+1905,Cable Organiser,1,been using it for a month poor quality control defective,negative
+1906,Monitor Light,5,bought this for my home office perfect product highly satisfied,positive
+1907,Webcam,1,honestly complete waste of money,negative
+1908,Laptop Stand,2,received it yesterday broke on first use,negative
+1909,Cable Organiser,5,my colleague recommended this best purchase this year,positive
+1910,Mechanical Keyboard,2,just arrived worst product I have bought,negative
+1911,Monitor Light,5,update after 3 months exceeded my expectations,positive
+1912,USB Hub,1,update after 3 months worst product I have bought,negative
+1913,Webcam,1,in my opinion cheaply made and flimsy,positive
+1914,Webcam,5,bought this for my home office amazing quality fast shipping,positive
+1915,Laptop Stand,3,my colleague recommended this nothing special but works fine,neutral
+1916,Laptop Stand,2,received it yesterday complete waste of money will contact seller,negative
+1917,Monitor Light,3,honestly nothing special but works fine gets the job done,neutral
+1918,Mouse Pad,5,just arrived solid construction,positive
+1919,Monitor Light,4,after using it fast delivery and well packaged packaging was fine,positive
+1920,Laptop Stand,1,received it yesterday battery life is terrible,negative
+1921,Monitor Light,4,my colleague recommended this superb quality no complaints shipping was quick,neutral
+1922,Laptop Stand,3,received it yesterday delivery slow but product acceptable nothing to complain about,neutral
+1923,Monitor Light,5,in my opinion would definitely recommend worth every penny,positive
+1924,Mechanical Keyboard,5,after using it fast delivery and well packaged,positive
+1925,Laptop Stand,2,after using it does not match description,negative
+1926,Wireless Headphones,5,after using it excellent value for money,positive
+1927,Monitor Light,3,received it yesterday decent enough for occasional use,negative
+1928,Monitor Light,4,after using it solid construction,positive
+1929,Cable Organiser,3,in my opinion delivery slow but product acceptable,neutral
+1930,Webcam,2,my colleague recommended this stopped working after two weeks,negative
+1931,Webcam,5,my colleague recommended this great build quality,positive
+1932,USB Hub,5,tbh exactly as described worth every penny,positive
+1933,Webcam,1,just arrived broke on first use will contact seller,negative
+1934,USB Hub,1,been using it for a month returned immediately for refund,negative
+1935,Mechanical Keyboard,1,after using it terrible customer service,negative
+1936,Wireless Headphones,5,been using it for a month amazing quality fast shipping,neutral
+1937,USB Hub,3,to be fair delivery slow but product acceptable,neutral
+1938,USB Hub,5,honestly outstanding performance great design worth every penny,positive
+1939,Webcam,2,honestly not worth the price,negative
+1940,Mechanical Keyboard,3,honestly mediocre as expected nothing to complain about,neutral
+1941,Mouse Pad,5,my colleague recommended this absolutely love this product shipping was quick,positive
+1942,Laptop Stand,2,received it yesterday very disappointed with the quality very frustrating,negative
+1943,Webcam,5,my colleague recommended this fast delivery and well packaged,positive
+1944,USB Hub,5,tbh excellent value for money,positive
+1945,Monitor Light,4,just arrived excellent value for money,positive
+1946,Laptop Stand,5,bought this for my home office would definitely recommend,positive
+1947,Webcam,5,overall great build quality,positive
+1948,Webcam,5,bought this for my home office best purchase this year,positive
+1949,Webcam,5,overall exceeded my expectations,positive
+1950,Webcam,4,overall best purchase this year worth every penny,positive
+1951,Monitor Light,2,tbh does not match description will contact seller,negative
+1952,Wireless Headphones,2,received it yesterday broke on first use do not buy,positive
+1953,USB Hub,5,just arrived exactly as described,positive
+1954,USB Hub,3,update after 3 months delivery slow but product acceptable,neutral
+1955,Wireless Headphones,5,bought this for my home office great build quality,positive
+1956,USB Hub,5,honestly perfect product highly satisfied,positive
+1957,Wireless Headphones,4,just arrived solid construction,positive
+1958,Laptop Stand,3,honestly looks different from photo,neutral
+1959,Wireless Headphones,5,my colleague recommended this fast delivery and well packaged,positive
+1960,Monitor Light,1,just arrived poor quality control defective,negative
+1961,USB Hub,2,update after 3 months arrived damaged,negative
+1962,Webcam,1,just arrived returned immediately for refund,negative
+1963,Wireless Headphones,5,received it yesterday best purchase this year,positive
+1964,Webcam,3,update after 3 months mediocre as expected,neutral
+1965,Monitor Light,5,received it yesterday solid construction packaging was fine,positive
+1966,Webcam,3,my colleague recommended this average quality for price,neutral
+1967,Monitor Light,4,honestly amazing quality fast shipping shipping was quick,positive
+1968,USB Hub,2,tbh very disappointed with the quality,negative
+1969,Webcam,5,bought this for my home office would definitely recommend,positive
+1970,USB Hub,5,after using it superb quality no complaints worth every penny,positive
+1971,Cable Organiser,5,in my opinion works perfectly out of the box,positive
+1972,Laptop Stand,4,just arrived solid construction packaging was fine,positive
+1973,Monitor Light,5,my colleague recommended this exactly as described worth every penny,positive
+1974,Laptop Stand,2,in my opinion not worth the price do not buy,negative
+1975,Monitor Light,5,bought this for my home office perfect product highly satisfied worth every penny,positive
+1976,Wireless Headphones,5,after using it perfect product highly satisfied,positive
+1977,Mouse Pad,1,after using it broke on first use very frustrating,negative
+1978,Laptop Stand,4,bought this for my home office works perfectly out of the box,positive
+1979,Monitor Light,5,to be fair excellent value for money,positive
+1980,Monitor Light,2,been using it for a month returned immediately for refund,negative
+1981,Laptop Stand,5,to be fair would definitely recommend,positive
+1982,Laptop Stand,4,to be fair fast delivery and well packaged,positive
+1983,Webcam,2,honestly terrible customer service,negative
+1984,Wireless Headphones,5,bought this for my home office would definitely recommend,positive
+1985,Cable Organiser,5,in my opinion solid construction,positive
+1986,Wireless Headphones,3,in my opinion nothing special but works fine gets the job done,neutral
+1987,Mouse Pad,4,update after 3 months solid construction shipping was quick,positive
+1988,Laptop Stand,3,received it yesterday it does the job nothing more,neutral
+1989,Mouse Pad,5,update after 3 months superb quality no complaints shipping was quick,positive
+1990,Webcam,3,to be fair mediocre as expected gets the job done,neutral
+1991,Laptop Stand,3,just arrived delivery slow but product acceptable gets the job done,neutral
+1992,Mouse Pad,1,received it yesterday never buying again,negative
+1993,Cable Organiser,5,just arrived great build quality,positive
+1994,Wireless Headphones,5,in my opinion superb quality no complaints shipping was quick,positive
+1995,Wireless Headphones,5,after using it superb quality no complaints,positive
+1996,Mouse Pad,5,been using it for a month absolutely love this product,positive
+1997,Cable Organiser,4,received it yesterday superb quality no complaints,positive
+1998,Webcam,2,in my opinion not worth the price do not buy,negative
+1999,Cable Organiser,5,been using it for a month absolutely love this product,neutral
+2000,Cable Organiser,3,honestly mediocre as expected it is what it is,neutral

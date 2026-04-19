@@ -1,0 +1,5 @@
+Cluster,Segment Label,Customers,Customer %,Revenue (£),Revenue %,Avg Monetary (£),Avg Frequency,Avg Recency (days)
+0,Churned / Inactive,1377,31.7,411160.0,4.6,299.0,15.0,185.0
+1,New / Occasional,872,20.1,533718.0,6.0,612.0,38.7,20.0
+2,Champions,868,20.0,6112947.0,68.6,7043.0,282.9,13.0
+3,Loyal Regulars,1221,28.1,1853582.0,20.8,1518.0,80.2,96.0

@@ -1,0 +1,1 @@
+{"rule_acc": 0.701, "results": {"Logistic Regression": {"accuracy": 0.9225, "cv": 0.92}, "Naive Bayes": {"accuracy": 0.9225, "cv": 0.92}, "Linear SVM": {"accuracy": 0.9225, "cv": 0.92}}, "best": "Logistic Regression"}
